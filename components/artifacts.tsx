@@ -139,9 +139,9 @@ export function JoltShot() {
 export function HarborPhones() {
   const { t } = useLang()
   const screens = [
-    { src: "/tools/harbor/home.webp", alt: "Harbor: Home" },
-    { src: "/tools/harbor/title-series.webp", alt: "Harbor: a series" },
-    { src: "/tools/harbor/continue.webp", alt: "Harbor: Continue" },
+    { src: "/tools/harbor/home.webp", alt: "Pierr: Home" },
+    { src: "/tools/harbor/title-series.webp", alt: "Pierr: a series" },
+    { src: "/tools/harbor/continue.webp", alt: "Pierr: Continue" },
   ]
   return (
     <Frame note={t.harborNote}>
