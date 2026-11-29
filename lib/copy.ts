@@ -137,7 +137,7 @@ export const copy: Record<Lang, Copy> = {
         body: "Opens, inspects and repairs STL, OBJ, 3MF and .bread files. Analysis runs when you ask for it, and a repair is saved as a separate copy, so the original is never changed.",
         figure: "106 / 106",
         figureLabel: "real test models come out of a repair closed",
-        meta: "Windows · Linux in Nightly · free",
+        meta: "Windows, free · Linux in Nightly, paid",
         store: { note: "Or from the Microsoft Store: signed by Microsoft and kept up to date for you.", alt: "Download from the Microsoft Store" },
       },
       harbor: {
@@ -388,7 +388,7 @@ export const copy: Record<Lang, Copy> = {
         body: "Abre, inspecciona y repara archivos STL, OBJ, 3MF y .bread. El análisis corre cuando lo pedís, y una reparación se guarda como copia aparte, así que el original nunca cambia.",
         figure: "106 / 106",
         figureLabel: "modelos reales de prueba salen cerrados de una reparación",
-        meta: "Windows · Linux en Nightly · gratis",
+        meta: "Windows, gratis · Linux en Nightly, pago",
         store: { note: "O desde Microsoft Store: firmado por Microsoft y siempre actualizado.", alt: "Descargar desde Microsoft Store" },
       },
       harbor: {
