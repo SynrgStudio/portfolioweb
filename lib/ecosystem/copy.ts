@@ -64,8 +64,8 @@ type Copy = {
     kicker: string
     title: string
     body: string
-    nodes: { blender: string; caliper: string; bread: string; slicer: string; printer: string; browser: string }
-    edges: { bridge: string; caliper: string; slicer: string; printer: string; browser: string }
+    nodes: { blender: string; caliper: string; bread: string; slicer: string; printer: string; browser: string; nudl: string }
+    edges: { bridge: string; caliper: string; slicer: string; printer: string; browser: string; nudl: string }
   }
   measured: {
     kicker: string
@@ -80,6 +80,7 @@ type Copy = {
     caliper: { kind: string; body: string; cta: string }
     bread: { kind: string; body: string; cta: string }
     slicer: { kind: string; body: string; cta: string }
+    nudl: { kind: string; body: string; cta: string }
   }
   credit: string
 }
@@ -87,13 +88,13 @@ type Copy = {
 export const copy: Record<Lang, Copy> = {
   en: {
     meta: {
-      title: "One model, three tools — SynrgStudio",
-      description: "How Caliper, the .bread format and Breadslicer connect, shown on a real miniature that your browser decodes, checks, repairs and slices while you scroll.",
+      title: "One model, four tools — SynrgStudio",
+      description: "How Caliper, the .bread format, Breadslicer and nudl connect, shown on a real miniature that your browser decodes, checks, repairs and slices while you scroll.",
     },
     hero: {
-      label: "Ecosystem · Caliper × .bread × Breadslicer",
-      title: ["One model.", "Three tools.", "Not one bit lost."],
-      body: "Caliper makes a model printable, .bread carries it without losing a bit, and Breadslicer turns it into layers. Scroll, and watch the whole chain run on a real miniature. Nothing here is a video: whatever can run in a browser is running in yours.",
+      label: "Ecosystem · Caliper × .bread × Breadslicer × nudl",
+      title: ["One model.", "Four tools.", "Not one bit lost."],
+      body: "Caliper makes a model printable, .bread carries it without losing a bit, and Breadslicer turns it into layers of resin, nudl into layers of filament. Scroll, and watch the whole chain run on a real miniature. Nothing here is a video: whatever can run in a browser is running in yours.",
       scroll: "Scroll",
       loading: "Decoding the model…",
       decoded: (tri, ms) => `${tri} triangles decoded from .bread in ${ms}, by the format's own WebAssembly, in this browser`,
@@ -162,14 +163,15 @@ export const copy: Record<Lang, Copy> = {
     loop: {
       kicker: "04 · The chain",
       title: "How they talk to each other.",
-      body: "One open format in the middle, so no tool has to guess what another one meant.",
-      nodes: { blender: "Blender", caliper: "Caliper", bread: ".bread", slicer: "Breadslicer", printer: "Printer", browser: "Any browser" },
+      body: "One open format in the middle, so no tool has to guess what another one meant. The scene, the meshes, the paint and the volumes mean the same to all of them; what belongs to one program alone, its own settings, goes in the file under its own name (PROG), and every program reads its own and leaves the others' as they are. So Breadslicer, Caliper and nudl share one file.",
+      nodes: { blender: "Blender", caliper: "Caliper", bread: ".bread", slicer: "Breadslicer", printer: "Printer", browser: "Any browser", nudl: "nudl" },
       edges: {
         bridge: "Caliper Bridge runs Caliper from Blender",
         caliper: `reads and writes .bread, since ${FACTS.caliperBreadSince}`,
         slicer: "projects in .bread, with supports",
         printer: "CTB, GOO, Anycubic and more",
         browser: "the viewer opens .bread on the web",
+        nudl: "filament projects in .bread",
       },
     },
     measured: {
@@ -193,18 +195,19 @@ export const copy: Record<Lang, Copy> = {
       caliper: { kind: "Repair · free", body: "Analysis and repair of meshes for 3D printing, for Windows and Linux.", cta: "caliper.synrgs.tech" },
       bread: { kind: "Format · Apache-2.0", body: `The specification, version 3, the conformance files and the reference implementation: bread-format ${FACTS.crateVersion} on crates.io, ${FACTS.npmVersion} on npm and ${FACTS.pypiVersion} on PyPI.`, cta: "bread.synrgs.tech" },
       slicer: { kind: "Slicer · beta", body: "The resin slicer, free software, in open beta for Windows.", cta: "breadslicer.app" },
+      nudl: { kind: "Filament slicer · AGPL-3.0", body: "A new slicer, and a slicer for your phone, for Windows and Android. It reads and writes .bread.", cta: "nudl.synrgs.tech" },
     },
     credit: "The model: Death Knight, by MZ4250, under CC BY 4.0, unchanged: every coordinate is the STL's, bit for bit. The project around it, its orientation, supports and printer, was made in Breadslicer.",
   },
   es: {
     meta: {
-      title: "Un modelo, tres herramientas — SynrgStudio",
-      description: "Cómo se conectan Caliper, el formato .bread y Breadslicer, sobre una miniatura real que tu navegador decodifica, revisa, repara y corta mientras bajás.",
+      title: "Un modelo, cuatro herramientas — SynrgStudio",
+      description: "Cómo se conectan Caliper, el formato .bread, Breadslicer y nudl, sobre una miniatura real que tu navegador decodifica, revisa, repara y corta mientras bajás.",
     },
     hero: {
-      label: "Ecosistema · Caliper × .bread × Breadslicer",
-      title: ["Un modelo.", "Tres herramientas.", "Ni un bit perdido."],
-      body: "Caliper deja un modelo listo para imprimir, .bread lo lleva sin perder un bit y Breadslicer lo convierte en capas. Bajá y mirá la cadena entera sobre una miniatura real. Nada de esto es un video: lo que puede correr en un navegador corre en el tuyo.",
+      label: "Ecosistema · Caliper × .bread × Breadslicer × nudl",
+      title: ["Un modelo.", "Cuatro herramientas.", "Ni un bit perdido."],
+      body: "Caliper deja un modelo listo para imprimir, .bread lo lleva sin perder un bit, y Breadslicer lo convierte en capas de resina y nudl en capas de filamento. Bajá y mirá la cadena entera sobre una miniatura real. Nada de esto es un video: lo que puede correr en un navegador corre en el tuyo.",
       scroll: "Bajá",
       loading: "Decodificando el modelo…",
       decoded: (tri, ms) => `${tri} triángulos decodificados del .bread en ${ms}, con el WebAssembly del propio formato, en este navegador`,
@@ -273,14 +276,15 @@ export const copy: Record<Lang, Copy> = {
     loop: {
       kicker: "04 · La cadena",
       title: "Cómo se hablan entre ellas.",
-      body: "Un formato abierto en el medio, así ninguna herramienta tiene que adivinar qué quiso decir otra.",
-      nodes: { blender: "Blender", caliper: "Caliper", bread: ".bread", slicer: "Breadslicer", printer: "Impresora", browser: "Cualquier navegador" },
+      body: "Un formato abierto en el medio, así ninguna herramienta tiene que adivinar qué quiso decir otra. La escena, las mallas, la pintura y los volúmenes significan lo mismo para todas; lo que es de un solo programa, sus propios ajustes, va en el archivo bajo su nombre (PROG), y cada programa lee lo suyo y deja lo de los otros como está. Así Breadslicer, Caliper y nudl comparten un mismo archivo.",
+      nodes: { blender: "Blender", caliper: "Caliper", bread: ".bread", slicer: "Breadslicer", printer: "Impresora", browser: "Cualquier navegador", nudl: "nudl" },
       edges: {
         bridge: "Caliper Bridge corre Caliper desde Blender",
         caliper: `lee y escribe .bread, desde la ${FACTS.caliperBreadSince}`,
         slicer: "proyectos en .bread, con soportes",
         printer: "CTB, GOO, Anycubic y más",
         browser: "el visor abre .bread en la web",
+        nudl: "proyectos de filamento en .bread",
       },
     },
     measured: {
@@ -304,6 +308,7 @@ export const copy: Record<Lang, Copy> = {
       caliper: { kind: "Reparación · gratis", body: "Análisis y reparación de mallas para impresión 3D, para Windows y Linux.", cta: "caliper.synrgs.tech" },
       bread: { kind: "Formato · Apache-2.0", body: `La especificación, versión 3, los archivos de conformidad y la implementación de referencia: bread-format ${FACTS.crateVersion} en crates.io, ${FACTS.npmVersion} en npm y ${FACTS.pypiVersion} en PyPI.`, cta: "bread.synrgs.tech" },
       slicer: { kind: "Slicer · beta", body: "El slicer de resina, software libre, en beta abierta para Windows.", cta: "breadslicer.app" },
+      nudl: { kind: "Slicer de filamento · AGPL-3.0", body: "Un slicer nuevo, y un slicer para el celular, para Windows y Android. Lee y escribe .bread.", cta: "nudl.synrgs.tech" },
     },
     credit: "El modelo: Death Knight, de MZ4250, bajo CC BY 4.0, sin cambios: cada coordenada es la del STL, bit a bit. El proyecto alrededor, su orientación, sus soportes y su impresora, se hizo en Breadslicer.",
   },
