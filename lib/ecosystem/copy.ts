@@ -15,6 +15,11 @@ export const FACTS = {
   // facts.toml: conformance_valid, conformance_invalid; spec v2 (tag spec-v2)
   conformanceValid: 22,
   conformanceInvalid: 24,
+  // Lo publicado de la implementación de referencia, bread-format en los tres registros (crates.io,
+  // npm, PyPI), comprobado en cada registro el 2026-11-29; breadslicer-app/bread-format PR #180.
+  crateVersion: "0.5.0",
+  npmVersion: "0.2.0",
+  pypiVersion: "0.1.0",
 }
 
 type Copy = {
@@ -186,8 +191,8 @@ export const copy: Record<Lang, Copy> = {
     get: {
       title: "Get them.",
       caliper: { kind: "Repair · free", body: "Analysis and repair of meshes for 3D printing, for Windows.", cta: "caliper.synrgs.tech" },
-      bread: { kind: "Format · Apache-2.0", body: "The specification, version 2, the conformance files and the reference implementation.", cta: "bread.synrgs.tech" },
-      slicer: { kind: "Slicer · alpha", body: "The resin slicer, free software. The first alpha for Windows is out.", cta: "breadslicer.app" },
+      bread: { kind: "Format · Apache-2.0", body: `The specification, version 2, the conformance files and the reference implementation: bread-format ${FACTS.crateVersion} on crates.io, ${FACTS.npmVersion} on npm and ${FACTS.pypiVersion} on PyPI.`, cta: "bread.synrgs.tech" },
+      slicer: { kind: "Slicer · beta", body: "The resin slicer, free software, in open beta for Windows.", cta: "breadslicer.app" },
     },
     credit: "The model: Death Knight, by MZ4250, under CC BY 4.0, unchanged: every coordinate is the STL's, bit for bit. The project around it, its orientation, supports and printer, was made in Breadslicer.",
   },
@@ -297,8 +302,8 @@ export const copy: Record<Lang, Copy> = {
     get: {
       title: "Conseguilas.",
       caliper: { kind: "Reparación · gratis", body: "Análisis y reparación de mallas para impresión 3D, para Windows.", cta: "caliper.synrgs.tech" },
-      bread: { kind: "Formato · Apache-2.0", body: "La especificación, versión 2, los archivos de conformidad y la implementación de referencia.", cta: "bread.synrgs.tech" },
-      slicer: { kind: "Slicer · alfa", body: "El slicer de resina, software libre. Ya salió la primera alfa para Windows.", cta: "breadslicer.app" },
+      bread: { kind: "Formato · Apache-2.0", body: `La especificación, versión 2, los archivos de conformidad y la implementación de referencia: bread-format ${FACTS.crateVersion} en crates.io, ${FACTS.npmVersion} en npm y ${FACTS.pypiVersion} en PyPI.`, cta: "bread.synrgs.tech" },
+      slicer: { kind: "Slicer · beta", body: "El slicer de resina, software libre, en beta abierta para Windows.", cta: "breadslicer.app" },
     },
     credit: "El modelo: Death Knight, de MZ4250, bajo CC BY 4.0, sin cambios: cada coordenada es la del STL, bit a bit. El proyecto alrededor, su orientación, sus soportes y su impresora, se hizo en Breadslicer.",
   },
