@@ -10,7 +10,7 @@ import type { Engine, Stats } from "@/lib/ecosystem/engine"
 // y, delante, un capítulo por herramienta. Cada capítulo es alto y su texto queda fijo mientras
 // el scroll avanza la escena: S = capítulo + cuánto se avanzó en él.
 
-const TONE = { caliper: "#f68a3b", bread: "#f2e3c2", slicer: "#d7a75a", ink: "#f0f0ed" }
+const TONE = { caliper: "#f68a3b", bread: "#f2e3c2", slicer: "#d7a75a", nudl: "#e2a750", ink: "#f0f0ed" }
 const CHAPTERS = [150, 320, 320, 360, 220, 160] // alto de cada capítulo, en vh
 // el degradado lateral se desvanece arriba y abajo: cuando el capítulo se suelta y sube, no deja un borde
 const FADE_Y = "linear-gradient(180deg, transparent 0, #000 22%, #000 78%, transparent 100%)"
@@ -283,7 +283,7 @@ export default function Ecosystem() {
           <p className="mt-4 max-w-[52rem] text-xs text-faint">{t.measured.machine}</p>
 
           <h2 className="display mt-24 text-[clamp(1.8rem,3.6vw,3rem)]">{t.get.title}</h2>
-          <div className="mt-8 grid gap-5 md:grid-cols-3">
+          <div className="mt-8 grid gap-5 sm:grid-cols-2 xl:grid-cols-4">
             <Card tone={TONE.caliper} name="Caliper" icon="/tools/caliper.svg" c={t.get.caliper} href="https://caliper.synrgs.tech">
               <a href={STORE} target="_blank" rel="noopener noreferrer" className="mt-5 inline-block transition-opacity hover:opacity-85">
                 <Image src={`/tools/microsoft-store-${lang}.svg`} alt={lang === "es" ? "Descargar desde Microsoft Store" : "Download from the Microsoft Store"} width={161} height={44} className="h-10 w-auto" />
@@ -291,6 +291,7 @@ export default function Ecosystem() {
             </Card>
             <Card tone={TONE.bread} name=".bread" c={t.get.bread} href="https://bread.synrgs.tech" />
             <Card tone={TONE.slicer} name="Breadslicer" icon="/tools/breadslicer.png" c={t.get.slicer} href="https://breadslicer.app" />
+            <Card tone={TONE.nudl} name="nudl" icon="/tools/nudl.svg" c={t.get.nudl} href="https://nudl.synrgs.tech" />
           </div>
           <p className="mt-14 max-w-[52rem] text-xs leading-relaxed text-faint">
             {t.credit}{" "}
@@ -448,6 +449,7 @@ function Chain({ t, on }: { t: LoopCopy; on: boolean }) {
     { id: "slicer", x: 870, y: 270, label: t.nodes.slicer, tone: TONE.slicer, img: "/tools/breadslicer.png" },
     { id: "printer", x: 870, y: 460, label: t.nodes.printer, tone: "#a3a4a6" },
     { id: "browser", x: 480, y: 460, label: t.nodes.browser, tone: "#a3a4a6" },
+    { id: "nudl", x: 870, y: 80, label: t.nodes.nudl, tone: TONE.nudl, img: "/tools/nudl.svg" },
   ]
   const at = (id: string) => nodes.find((x) => x.id === id)!
   // lo que viaja por cada línea: en su sentido (go) y al revés (back)
@@ -457,8 +459,10 @@ function Chain({ t, on }: { t: LoopCopy; on: boolean }) {
     { a: "bread", b: "slicer", label: t.edges.slicer, tone: TONE.slicer, go: ["MESH"], back: ["SUPP", "HOLW", "SPRV"] },
     { a: "slicer", b: "printer", label: t.edges.printer, tone: TONE.slicer, side: -1, go: [".ctb"], back: [] as string[] },
     { a: "bread", b: "browser", label: t.edges.browser, tone: TONE.bread, side: -1, go: ["SCNE", "MESH"], back: [] as string[] },
+    { a: "bread", b: "nudl", label: t.edges.nudl, tone: TONE.nudl, go: ["MESH", "SURF"], back: ["PROG", "VOLM"] },
   ]
-  const ring = ["SCNE", "MESH", "THMB", "PROJ", "SUPP", "HOLW", "SPRV", "SURF", "ROLE", "META"]
+  const ring = ["SCNE", "MESH", "THMB", "PROJ", "SUPP", "HOLW", "SPRV", "SURF", "ROLE", "META", "PROG", "VOLM"]
+  const RING = 76 // el radio del anillo de chunks
   const R = (nd: (typeof nodes)[number]) => (nd.big ? 96 : 34) // las líneas del .bread terminan afuera de su anillo
   return (
     <div className="mt-10 overflow-x-auto pb-2">
@@ -484,8 +488,10 @@ function Chain({ t, on }: { t: LoopCopy; on: boolean }) {
         {edges.map((e, i) => {
           const A = at(e.a), B = at(e.b)
           const vertical = A.x === B.x
-          const x1 = vertical ? A.x : A.x + R(A), x2 = vertical ? B.x : B.x - R(B)
-          const y1 = vertical ? A.y + R(A) : A.y, y2 = vertical ? B.y - R(B) : B.y
+          const diagonal = !vertical && A.y !== B.y
+          const d = Math.hypot(B.x - A.x, B.y - A.y), ux = (B.x - A.x) / d, uy = (B.y - A.y) / d
+          const x1 = A.x + ux * R(A), x2 = B.x - ux * R(B)
+          const y1 = A.y + uy * R(A), y2 = B.y - uy * R(B)
           const len = Math.hypot(x2 - x1, y2 - y1)
           const mx = (x1 + x2) / 2, my = (y1 + y2) / 2
           const id = `edge-${i}`
@@ -509,9 +515,9 @@ function Chain({ t, on }: { t: LoopCopy; on: boolean }) {
                 opacity={0.55}
               />
               <text
-                x={vertical ? mx + (e.side ?? 1) * 32 : mx}
-                y={vertical ? my + 4 : my - 18}
-                textAnchor={vertical ? ((e.side ?? 1) > 0 ? "start" : "end") : "middle"}
+                x={vertical ? mx + (e.side ?? 1) * 32 : diagonal ? mx + 16 : mx}
+                y={vertical ? my + 4 : diagonal ? my + 22 : my - 18}
+                textAnchor={vertical ? ((e.side ?? 1) > 0 ? "start" : "end") : diagonal ? "start" : "middle"}
                 fill="#a3a4a6"
                 style={{ font: "500 12.5px var(--font-mono), monospace", opacity: on ? 1 : 0, transition: `opacity .6s ${0.4 + i * 0.18}s` }}
               >
@@ -545,15 +551,15 @@ function Chain({ t, on }: { t: LoopCopy; on: boolean }) {
           <circle cx={480} cy={270} r={46} fill={TONE.bread} opacity={0.22} filter="url(#glow)" />
           {!still && <circle className="pulse" cx={480} cy={270} r={46} fill="none" stroke={TONE.bread} strokeWidth={1.5} />}
           {/* los chunks orbitan sin girar: el texto siempre se lee derecho */}
-          <circle cx={480} cy={270} r={70} fill="none" stroke={TONE.bread} strokeOpacity={0.2} strokeDasharray="2 7" />
+          <circle cx={480} cy={270} r={RING} fill="none" stroke={TONE.bread} strokeOpacity={0.2} strokeDasharray="2 7" />
           {ring.map((tag, i) => {
             const a = (i / ring.length) * Math.PI * 2
-            const x = 480 + Math.cos(a) * 70
-            const y = 270 + Math.sin(a) * 70
+            const x = 480 + Math.cos(a) * RING
+            const y = 270 + Math.sin(a) * RING
             return (
               <g key={tag} transform={still ? `translate(${x} ${y})` : undefined}>
                 {!still && (
-                  <animateMotion dur="48s" begin={`-${(i / ring.length) * 48}s`} repeatCount="indefinite" path="M550 270 A70 70 0 1 1 410 270 A70 70 0 1 1 550 270" />
+                  <animateMotion dur="48s" begin={`-${(i / ring.length) * 48}s`} repeatCount="indefinite" path={`M${480 + RING} 270 A${RING} ${RING} 0 1 1 ${480 - RING} 270 A${RING} ${RING} 0 1 1 ${480 + RING} 270`} />
                 )}
                 <rect x={-17} y={-8} width={34} height={16} rx={2} fill="#111214" stroke={TONE.bread} strokeOpacity={0.45} />
                 <text y={3.5} textAnchor="middle" fill={TONE.bread} style={{ font: "600 9px var(--font-mono), monospace" }}>
