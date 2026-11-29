@@ -75,7 +75,7 @@ export const specs: Partial<Record<ToolId, Record<Lang, Spec>>> = {
         { value: "0.44 s", label: "to open 20 million triangles" },
         { value: "0 mm", label: "median distance from a repaired vertex to the original" },
         { value: "106 / 106", label: "give the very same file when repaired twice" },
-        { value: "1.5 MB", label: "the whole Caliper.exe" },
+        { value: "20.8 MB", label: "the installer, everything included (0.9.11)" },
       ],
       compare: {
         title: "Time to open a model, ready to draw",
@@ -97,7 +97,7 @@ export const specs: Partial<Record<ToolId, Record<Lang, Spec>>> = {
         { value: "0,44 s", label: "para abrir 20 millones de triángulos" },
         { value: "0 mm", label: "distancia mediana de un vértice reparado al original" },
         { value: "106 / 106", label: "dan exactamente el mismo archivo al repararlos dos veces" },
-        { value: "1,5 MB", label: "todo Caliper.exe" },
+        { value: "20,8 MB", label: "el instalador, con todo incluido (0.9.11)" },
       ],
       compare: {
         title: "Tiempo para abrir un modelo, listo para dibujar",

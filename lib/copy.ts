@@ -133,8 +133,8 @@ export const copy: Record<Lang, Copy> = {
         meta: "Windows 10 and 11 · no telemetry · GPL v3",
       },
       caliper: {
-        kind: "STL viewer and repair",
-        body: "Opens, inspects and repairs STL files. Analysis runs when you ask for it, and a repair is saved as a separate copy, so the original is never changed.",
+        kind: "Mesh viewer and repair",
+        body: "Opens, inspects and repairs STL, OBJ, 3MF and .bread files. Analysis runs when you ask for it, and a repair is saved as a separate copy, so the original is never changed.",
         figure: "106 / 106",
         figureLabel: "real test models come out of a repair closed",
         meta: "Windows · Linux in Nightly · free",
@@ -304,7 +304,7 @@ export const copy: Record<Lang, Copy> = {
         },
         {
           name: "Small and fast",
-          body: "Seek is one file of 1.0 MB, Caliper 1.5 MB, Jolt 2.5 MB. There is less to download, less to break and nothing to wait for.",
+          body: "Seek is one file of 1.0 MB, Jolt 2.5 MB. There is less to download, less to break and nothing to wait for.",
         },
         {
           name: "Design and code together",
@@ -384,8 +384,8 @@ export const copy: Record<Lang, Copy> = {
         meta: "Windows 10 y 11 · sin telemetría · GPL v3",
       },
       caliper: {
-        kind: "Visor y reparador de STL",
-        body: "Abre, inspecciona y repara archivos STL. El análisis corre cuando lo pedís, y una reparación se guarda como copia aparte, así que el original nunca cambia.",
+        kind: "Visor y reparador de mallas",
+        body: "Abre, inspecciona y repara archivos STL, OBJ, 3MF y .bread. El análisis corre cuando lo pedís, y una reparación se guarda como copia aparte, así que el original nunca cambia.",
         figure: "106 / 106",
         figureLabel: "modelos reales de prueba salen cerrados de una reparación",
         meta: "Windows · Linux en Nightly · gratis",
@@ -555,7 +555,7 @@ export const copy: Record<Lang, Copy> = {
         },
         {
           name: "Chico y rápido",
-          body: "Seek es un archivo de 1,0 MB, Caliper pesa 1,5 MB y Jolt 2,5 MB. Hay menos para descargar, menos para romperse y nada que esperar.",
+          body: "Seek es un archivo de 1,0 MB y Jolt pesa 2,5 MB. Hay menos para descargar, menos para romperse y nada que esperar.",
         },
         {
           name: "Diseño y código juntos",
