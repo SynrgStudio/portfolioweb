@@ -638,7 +638,7 @@ export const tools: {
     icon: "/tools/harbor.svg",
     tone: "#7dd3fc",
     site: { label: "pierr.synrgs.tech", href: "https://pierr.synrgs.tech" },
-    repo: "https://github.com/SynrgStudio/harbor-android",
+    repo: "https://github.com/SynrgStudio/pierr-android",
   },
   {
     id: "webtomd",
