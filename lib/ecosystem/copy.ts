@@ -12,9 +12,9 @@ export const FACTS = {
   mz4250Ratio: 14,
   // facts.toml [implementations.caliper]: lee y escribe .bread desde la 0.9.6
   caliperBreadSince: "0.9.6",
-  // facts.toml: conformance_valid, conformance_invalid; spec v2 (tag spec-v2)
-  conformanceValid: 22,
-  conformanceInvalid: 24,
+  // facts.toml: conformance_valid, conformance_invalid; spec v3 (tag spec-v3)
+  conformanceValid: 27,
+  conformanceInvalid: 37,
   // Lo publicado de la implementación de referencia, bread-format en los tres registros (crates.io,
   // npm, PyPI), comprobado en cada registro el 2026-11-29; breadslicer-app/bread-format PR #180.
   crateVersion: "0.5.0",
@@ -135,7 +135,7 @@ export const copy: Record<Lang, Copy> = {
       },
       smaller: (x) => `${x}× smaller, and the same model`,
       chunks: "Chunks in this project, as Breadslicer saved it",
-      slicer: "THMB is the thumbnail, SCNE the scene with the model's place on the plate, PROJ the printer and the resin, SUPP every support as data, MESH the model. A file can also carry hollows (HOLW), a support preview (SPRV), what each part is (ROLE) and who made it (META).",
+      slicer: "THMB is the thumbnail, SCNE the scene with the model's place on the plate, PROJ the printer and the resin, SUPP every support as data, MESH the model. A file can also carry hollows (HOLW), a support preview (SPRV), what each part is (ROLE), who made it (META), each program's own settings (PROG) and volumes that act on a model without printing (VOLM).",
       facts: [
         [`${FACTS.mz4250Ratio}×`, `smaller than STL over ${FACTS.mz4250Models.toLocaleString("en-US")} public miniatures, ${FACTS.mz4250Stl} GB to ${FACTS.mz4250Bread} GB`],
         ["0 bits", "lost: every one of them came back exactly"],
@@ -191,7 +191,7 @@ export const copy: Record<Lang, Copy> = {
     get: {
       title: "Get them.",
       caliper: { kind: "Repair · free", body: "Analysis and repair of meshes for 3D printing, for Windows.", cta: "caliper.synrgs.tech" },
-      bread: { kind: "Format · Apache-2.0", body: `The specification, version 2, the conformance files and the reference implementation: bread-format ${FACTS.crateVersion} on crates.io, ${FACTS.npmVersion} on npm and ${FACTS.pypiVersion} on PyPI.`, cta: "bread.synrgs.tech" },
+      bread: { kind: "Format · Apache-2.0", body: `The specification, version 3, the conformance files and the reference implementation: bread-format ${FACTS.crateVersion} on crates.io, ${FACTS.npmVersion} on npm and ${FACTS.pypiVersion} on PyPI.`, cta: "bread.synrgs.tech" },
       slicer: { kind: "Slicer · beta", body: "The resin slicer, free software, in open beta for Windows.", cta: "breadslicer.app" },
     },
     credit: "The model: Death Knight, by MZ4250, under CC BY 4.0, unchanged: every coordinate is the STL's, bit for bit. The project around it, its orientation, supports and printer, was made in Breadslicer.",
@@ -246,7 +246,7 @@ export const copy: Record<Lang, Copy> = {
       },
       smaller: (x) => `${x} veces más chico, y el mismo modelo`,
       chunks: "Chunks de este proyecto, como lo guardó Breadslicer",
-      slicer: "THMB es la miniatura, SCNE la escena con el lugar del modelo en la placa, PROJ la impresora y la resina, SUPP cada soporte como datos, MESH el modelo. Un archivo también puede llevar ahuecados (HOLW), una vista previa de los soportes (SPRV), qué es cada parte (ROLE) y quién lo hizo (META).",
+      slicer: "THMB es la miniatura, SCNE la escena con el lugar del modelo en la placa, PROJ la impresora y la resina, SUPP cada soporte como datos, MESH el modelo. Un archivo también puede llevar ahuecados (HOLW), una vista previa de los soportes (SPRV), qué es cada parte (ROLE), quién lo hizo (META), los ajustes propios de cada programa (PROG) y volúmenes que actúan sobre un modelo sin imprimirse (VOLM).",
       facts: [
         [`${FACTS.mz4250Ratio}×`, `más chico que el STL en ${FACTS.mz4250Models.toLocaleString("es-AR")} miniaturas públicas, de ${FACTS.mz4250Stl} GB a ${String(FACTS.mz4250Bread).replace(".", ",")} GB`],
         ["0 bits", "perdidos: cada una volvió exactamente igual"],
@@ -302,7 +302,7 @@ export const copy: Record<Lang, Copy> = {
     get: {
       title: "Conseguilas.",
       caliper: { kind: "Reparación · gratis", body: "Análisis y reparación de mallas para impresión 3D, para Windows.", cta: "caliper.synrgs.tech" },
-      bread: { kind: "Formato · Apache-2.0", body: `La especificación, versión 2, los archivos de conformidad y la implementación de referencia: bread-format ${FACTS.crateVersion} en crates.io, ${FACTS.npmVersion} en npm y ${FACTS.pypiVersion} en PyPI.`, cta: "bread.synrgs.tech" },
+      bread: { kind: "Formato · Apache-2.0", body: `La especificación, versión 3, los archivos de conformidad y la implementación de referencia: bread-format ${FACTS.crateVersion} en crates.io, ${FACTS.npmVersion} en npm y ${FACTS.pypiVersion} en PyPI.`, cta: "bread.synrgs.tech" },
       slicer: { kind: "Slicer · beta", body: "El slicer de resina, software libre, en beta abierta para Windows.", cta: "breadslicer.app" },
     },
     credit: "El modelo: Death Knight, de MZ4250, bajo CC BY 4.0, sin cambios: cada coordenada es la del STL, bit a bit. El proyecto alrededor, su orientación, sus soportes y su impresora, se hizo en Breadslicer.",
