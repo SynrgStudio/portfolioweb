@@ -109,7 +109,7 @@ export const copy: Record<Lang, Copy> = {
       note: "The damage is made here, on a copy, to show the idea, and the edges are counted live in your browser. Caliper's real repairs are below.",
       facts: [
         ["106 / 106", "real test models come out of a repair closed"],
-        ["0.44 s", "to open 20 million triangles"],
+        ["0.58 s", "to open 20 million triangles (0.9.11)"],
         ["20.8 MB", "the whole Caliper installer (0.9.11)"],
       ],
     },
@@ -220,7 +220,7 @@ export const copy: Record<Lang, Copy> = {
       note: "El daño se hace acá, sobre una copia, para mostrar la idea, y los bordes se cuentan en vivo en tu navegador. Las reparaciones reales de Caliper están abajo.",
       facts: [
         ["106 / 106", "modelos reales de prueba salen cerrados de una reparación"],
-        ["0,44 s", "para abrir 20 millones de triángulos"],
+        ["0,58 s", "para abrir 20 millones de triángulos (0.9.11)"],
         ["20,8 MB", "todo el instalador de Caliper (0.9.11)"],
       ],
     },

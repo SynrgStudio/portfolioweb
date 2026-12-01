@@ -72,16 +72,16 @@ export const specs: Partial<Record<ToolId, Record<Lang, Spec>>> = {
   caliper: {
     en: {
       numbers: [
-        { value: "0.44 s", label: "to open 20 million triangles" },
+        { value: "0.58 s", label: "to open 20 million triangles" },
         { value: "0 mm", label: "median distance from a repaired vertex to the original" },
-        { value: "106 / 106", label: "give the very same file when repaired twice" },
+        { value: "106 / 106", label: "are left unchanged by a second repair" },
         { value: "20.8 MB", label: "the installer, everything included (0.9.11)" },
       ],
       compare: {
         title: "Time to open a model, ready to draw",
         rows: [
-          { name: "A 75 MB miniature, 1.5 million triangles", value: "40 ms", amount: 40, own: true },
-          { name: "A test model, 20 million triangles", value: "0.44 s", amount: 440, own: true },
+          { name: "An 80 MB miniature, 1.6 million triangles", value: "47 ms", amount: 47, own: true },
+          { name: "A test model, 20 million triangles", value: "0.58 s", amount: 580, own: true },
         ],
       },
       highlights: [
@@ -90,20 +90,20 @@ export const specs: Partial<Record<ToolId, Record<Lang, Spec>>> = {
         "Finds closed cavities and lets you choose which to keep.",
         "Works offline, and the stable version is free.",
       ],
-      note: "Measured on a Ryzen 7 5800X with an RTX 3090: repairs on 106 real models with Caliper 0.9.4, opening times on a development build.",
+      note: "Measured with Caliper 0.9.11 on a Ryzen 7 5800X with an RTX 3090: repairs on 106 real models; opening times are the median of 5 runs, with the file already cached.",
     },
     es: {
       numbers: [
-        { value: "0,44 s", label: "para abrir 20 millones de triángulos" },
+        { value: "0,58 s", label: "para abrir 20 millones de triángulos" },
         { value: "0 mm", label: "distancia mediana de un vértice reparado al original" },
-        { value: "106 / 106", label: "dan exactamente el mismo archivo al repararlos dos veces" },
+        { value: "106 / 106", label: "no cambian con una segunda reparación" },
         { value: "20,8 MB", label: "el instalador, con todo incluido (0.9.11)" },
       ],
       compare: {
         title: "Tiempo para abrir un modelo, listo para dibujar",
         rows: [
-          { name: "Una miniatura de 75 MB, 1,5 millones de triángulos", value: "40 ms", amount: 40, own: true },
-          { name: "Un modelo de prueba, 20 millones de triángulos", value: "0,44 s", amount: 440, own: true },
+          { name: "Una miniatura de 80 MB, 1,6 millones de triángulos", value: "47 ms", amount: 47, own: true },
+          { name: "Un modelo de prueba, 20 millones de triángulos", value: "0,58 s", amount: 580, own: true },
         ],
       },
       highlights: [
@@ -112,7 +112,7 @@ export const specs: Partial<Record<ToolId, Record<Lang, Spec>>> = {
         "Encuentra cavidades cerradas y deja elegir cuáles conservar.",
         "Funciona sin conexión, y la versión estable es gratis.",
       ],
-      note: "Medido en un Ryzen 7 5800X con una RTX 3090: las reparaciones, sobre 106 modelos reales con Caliper 0.9.4; los tiempos de apertura, en una versión de desarrollo.",
+      note: "Medido con Caliper 0.9.11 en un Ryzen 7 5800X con una RTX 3090: las reparaciones, sobre 106 modelos reales; los tiempos de apertura son la mediana de 5 corridas, con el archivo ya en caché.",
     },
   },
 
