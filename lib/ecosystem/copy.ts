@@ -16,10 +16,10 @@ export const FACTS = {
   conformanceValid: 27,
   conformanceInvalid: 37,
   // Lo publicado de la implementación de referencia, bread-format en los tres registros (crates.io,
-  // npm, PyPI), comprobado en cada registro el 2026-11-29; breadslicer-app/bread-format PR #180.
-  crateVersion: "0.5.0",
+  // npm, PyPI), comprobado en cada registro el 2026-12-01 (release 0.6.0).
+  crateVersion: "0.6.0",
   npmVersion: "0.2.0",
-  pypiVersion: "0.1.0",
+  pypiVersion: "0.2.0",
 }
 
 type Copy = {
