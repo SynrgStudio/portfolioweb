@@ -18,7 +18,7 @@ export const FACTS = {
   // Lo publicado de la implementación de referencia, bread-format en los tres registros (crates.io,
   // npm, PyPI), comprobado en cada registro el 2026-12-01 (release 0.6.0).
   crateVersion: "0.6.0",
-  npmVersion: "0.2.0",
+  npmVersion: "0.3.0",
   pypiVersion: "0.2.0",
 }
 
