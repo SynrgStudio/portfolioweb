@@ -137,7 +137,7 @@ export const specs: Partial<Record<ToolId, Record<Lang, Spec>>> = {
         "Torrents through librqbit, a Rust torrent engine, behind its HTTP API.",
         "Updates itself from GitHub, checked against the SHA-256 GitHub publishes.",
       ],
-      note: "Measured on a Samsung Galaxy A54 (Android 16, 120 Hz) with release builds 0.1.0 and 0.2.0; later versions were not measured again. Sizes from the 0.10.0 release.",
+      note: "Measured on a Samsung Galaxy A54 (Android 16, 120 Hz) with release builds 0.1.0 and 0.2.0; later versions were not measured again. Sizes from the 0.11.0 release.",
     },
     es: {
       numbers: [
@@ -159,7 +159,7 @@ export const specs: Partial<Record<ToolId, Record<Lang, Spec>>> = {
         "Torrents con librqbit, un motor de torrents en Rust, detrás de su API HTTP.",
         "Se actualiza sola desde GitHub, comparada con el SHA-256 que publica GitHub.",
       ],
-      note: "Medido en un Samsung Galaxy A54 (Android 16, 120 Hz) con builds de release 0.1.0 y 0.2.0; las versiones siguientes no se volvieron a medir. Tamaños de la release 0.10.0.",
+      note: "Medido en un Samsung Galaxy A54 (Android 16, 120 Hz) con builds de release 0.1.0 y 0.2.0; las versiones siguientes no se volvieron a medir. Tamaños de la release 0.11.0.",
     },
   },
 
