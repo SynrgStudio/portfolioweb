@@ -143,9 +143,9 @@ export const copy: Record<Lang, Copy> = {
       harbor: {
         kind: "Movies and series on Android",
         body: "A native Android app for movies and TV series that works with your Stremio account: your addons, your list and what you were watching come along and go back. Its own player with gestures and two subtitles at once, Chromecast and smart TVs, downloads for offline, alerts for new episodes, and a guard on mobile data. It ships no stream addons.",
-        figure: "20.6 MB",
+        figure: "20.9 MB",
         figureLabel: "the whole APK, with its torrent engine, FFmpeg audio and Chromecast",
-        meta: "Formerly Harbor for Android · Android 10 or later · Kotlin, Compose, Rust · English, Spanish, Portuguese · GPL v3",
+        meta: "Android 10 or later · Kotlin, Compose, Rust · English, Spanish, Portuguese · GPL v3",
       },
       webtomd: {
         kind: "Markdown proxy for LLMs",
@@ -394,9 +394,9 @@ export const copy: Record<Lang, Copy> = {
       harbor: {
         kind: "Películas y series en Android",
         body: "Una app nativa de Android para películas y series que funciona con tu cuenta de Stremio: tus addons, tu lista y lo que estabas viendo vienen con ella y vuelven. Reproductor propio con gestos y dos subtítulos a la vez, Chromecast y teles inteligentes, descargas para ver sin conexión, avisos de episodios nuevos y un freno a los datos móviles. No trae addons de streams.",
-        figure: "20,6 MB",
+        figure: "20,9 MB",
         figureLabel: "todo el APK, con su motor de torrents, el audio de FFmpeg y Chromecast",
-        meta: "Antes Harbor for Android · Android 10 o más nuevo · Kotlin, Compose, Rust · inglés, español, portugués · GPL v3",
+        meta: "Android 10 o más nuevo · Kotlin, Compose, Rust · inglés, español, portugués · GPL v3",
       },
       webtomd: {
         kind: "Proxy de Markdown para LLM",

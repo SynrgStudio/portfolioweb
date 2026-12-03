@@ -119,7 +119,7 @@ export const specs: Partial<Record<ToolId, Record<Lang, Spec>>> = {
   harbor: {
     en: {
       numbers: [
-        { value: "20.6 MB", label: "the APK for phones, with its torrent engine, FFmpeg audio and Chromecast" },
+        { value: "20.9 MB", label: "the APK for phones, with its torrent engine, FFmpeg audio and Chromecast" },
         { value: "Android 10", label: "or later" },
         { value: "0", label: "API keys inside the APK: metadata works without signing up" },
         { value: "0", label: "stream addons inside: it plays what your own addons return" },
@@ -134,14 +134,14 @@ export const specs: Partial<Record<ToolId, Record<Lang, Spec>>> = {
       highlights: [
         "Sync both ways with your Stremio account, watched marks in Stremio's own format.",
         "Plays on Chromecasts and DLNA smart TVs, with the phone as the remote.",
-        "Torrents through librqbit, the same Rust engine as Harbor desktop, behind its HTTP API.",
+        "Torrents through librqbit, a Rust torrent engine, behind its HTTP API.",
         "Updates itself from GitHub, checked against the SHA-256 GitHub publishes.",
       ],
-      note: "Measured on a Samsung Galaxy A54 (Android 16, 120 Hz) with release builds 0.1.0 and 0.2.0; later versions were not measured again. Sizes from the 0.8.0 release.",
+      note: "Measured on a Samsung Galaxy A54 (Android 16, 120 Hz) with release builds 0.1.0 and 0.2.0; later versions were not measured again. Sizes from the 0.9.0 release.",
     },
     es: {
       numbers: [
-        { value: "20,6 MB", label: "el APK para celulares, con su motor de torrents, el audio de FFmpeg y Chromecast" },
+        { value: "20,9 MB", label: "el APK para celulares, con su motor de torrents, el audio de FFmpeg y Chromecast" },
         { value: "Android 10", label: "o más nuevo" },
         { value: "0", label: "claves de API dentro del APK: los metadatos andan sin registrarse" },
         { value: "0", label: "addons de streams adentro: reproduce lo que devuelven tus addons" },
@@ -156,10 +156,10 @@ export const specs: Partial<Record<ToolId, Record<Lang, Spec>>> = {
       highlights: [
         "Sincroniza en los dos sentidos con tu cuenta de Stremio, con los vistos en el formato de Stremio.",
         "Se ve en Chromecasts y teles inteligentes DLNA, con el celular como control remoto.",
-        "Torrents con librqbit, el mismo motor en Rust que Harbor de escritorio, detrás de su API HTTP.",
+        "Torrents con librqbit, un motor de torrents en Rust, detrás de su API HTTP.",
         "Se actualiza sola desde GitHub, comparada con el SHA-256 que publica GitHub.",
       ],
-      note: "Medido en un Samsung Galaxy A54 (Android 16, 120 Hz) con builds de release 0.1.0 y 0.2.0; las versiones siguientes no se volvieron a medir. Tamaños de la release 0.8.0.",
+      note: "Medido en un Samsung Galaxy A54 (Android 16, 120 Hz) con builds de release 0.1.0 y 0.2.0; las versiones siguientes no se volvieron a medir. Tamaños de la release 0.9.0.",
     },
   },
 
