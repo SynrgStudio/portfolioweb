@@ -142,7 +142,7 @@ export const copy: Record<Lang, Copy> = {
       },
       harbor: {
         kind: "Movies and series on Android and Windows",
-        body: "A native Android app for movies and TV series that works with your Stremio account: your addons, your list and what you were watching come along and go back. Its own player with gestures and two subtitles at once, Chromecast and smart TVs, downloads for offline, alerts for new episodes, and a guard on mobile data. Also on Windows (0.2.5), with a reader for comics: stop on the phone and keep watching on the PC. It ships no stream addons.",
+        body: "A native Android app for movies and TV series that works with your Stremio account: your addons, your list and what you were watching come along and go back. Its own player with gestures and two subtitles at once, Chromecast and smart TVs, downloads for offline, alerts for new episodes, and a guard on mobile data. Also on Windows (0.3.0), with a reader for comics: stop on the phone and keep watching on the PC. It ships no stream addons.",
         figure: "21.0 MB",
         figureLabel: "the whole APK, with its torrent engine, FFmpeg audio and Chromecast",
         meta: "Android 10 or later · Kotlin, Compose, Rust · English, Spanish, Portuguese · GPL v3",
@@ -393,7 +393,7 @@ export const copy: Record<Lang, Copy> = {
       },
       harbor: {
         kind: "Películas y series en Android y Windows",
-        body: "Una app nativa de Android para películas y series que funciona con tu cuenta de Stremio: tus addons, tu lista y lo que estabas viendo vienen con ella y vuelven. Reproductor propio con gestos y dos subtítulos a la vez, Chromecast y teles inteligentes, descargas para ver sin conexión, avisos de episodios nuevos y un freno a los datos móviles. También en Windows (0.2.5), con un lector de cómics: pará en el celular y seguí mirando en la compu. No trae addons de streams.",
+        body: "Una app nativa de Android para películas y series que funciona con tu cuenta de Stremio: tus addons, tu lista y lo que estabas viendo vienen con ella y vuelven. Reproductor propio con gestos y dos subtítulos a la vez, Chromecast y teles inteligentes, descargas para ver sin conexión, avisos de episodios nuevos y un freno a los datos móviles. También en Windows (0.3.0), con un lector de cómics: pará en el celular y seguí mirando en la compu. No trae addons de streams.",
         figure: "21.0 MB",
         figureLabel: "todo el APK, con su motor de torrents, el audio de FFmpeg y Chromecast",
         meta: "Android 10 o más nuevo · Kotlin, Compose, Rust · inglés, español, portugués · GPL v3",
