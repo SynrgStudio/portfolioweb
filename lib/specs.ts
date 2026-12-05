@@ -75,7 +75,7 @@ export const specs: Partial<Record<ToolId, Record<Lang, Spec>>> = {
         { value: "0.58 s", label: "to open 20 million triangles" },
         { value: "0 mm", label: "median distance from a repaired vertex to the original" },
         { value: "106 / 106", label: "are left unchanged by a second repair" },
-        { value: "20.8 MB", label: "the installer, everything included (0.9.11)" },
+        { value: "21.1 MB", label: "the installer, everything included (0.9.13)" },
       ],
       compare: {
         title: "Time to open a model, ready to draw",
@@ -87,7 +87,7 @@ export const specs: Partial<Record<ToolId, Record<Lang, Spec>>> = {
       highlights: [
         "A repair comes out closed: no open or non-manifold edges.",
         "Batch mode analyses and repairs whole folders in parallel.",
-        "Finds closed cavities and lets you choose which to keep.",
+        "Finds closed cavities, and Repair keeps a hollowed model's hollow.",
         "Works offline, and the stable version is free.",
       ],
       note: "Measured with Caliper 0.9.11 on a Ryzen 7 5800X with an RTX 3090: repairs on 106 real models; opening times are the median of 5 runs, with the file already cached.",
@@ -97,7 +97,7 @@ export const specs: Partial<Record<ToolId, Record<Lang, Spec>>> = {
         { value: "0,58 s", label: "para abrir 20 millones de triángulos" },
         { value: "0 mm", label: "distancia mediana de un vértice reparado al original" },
         { value: "106 / 106", label: "no cambian con una segunda reparación" },
-        { value: "20,8 MB", label: "el instalador, con todo incluido (0.9.11)" },
+        { value: "21,1 MB", label: "el instalador, con todo incluido (0.9.13)" },
       ],
       compare: {
         title: "Tiempo para abrir un modelo, listo para dibujar",
@@ -109,7 +109,7 @@ export const specs: Partial<Record<ToolId, Record<Lang, Spec>>> = {
       highlights: [
         "Una reparación sale cerrada: sin bordes abiertos ni no-manifold.",
         "El modo carpeta analiza y repara carpetas enteras en paralelo.",
-        "Encuentra cavidades cerradas y deja elegir cuáles conservar.",
+        "Encuentra cavidades cerradas, y la reparación conserva el hueco de un modelo ahuecado.",
         "Funciona sin conexión, y la versión estable es gratis.",
       ],
       note: "Medido con Caliper 0.9.11 en un Ryzen 7 5800X con una RTX 3090: las reparaciones, sobre 106 modelos reales; los tiempos de apertura son la mediana de 5 corridas, con el archivo ya en caché.",

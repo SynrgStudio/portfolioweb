@@ -110,7 +110,7 @@ export const copy: Record<Lang, Copy> = {
       facts: [
         ["106 / 106", "real test models come out of a repair closed"],
         ["0.58 s", "to open 20 million triangles (0.9.11)"],
-        ["20.8 MB", "the whole Caliper installer (0.9.11)"],
+        ["21.1 MB", "the whole Caliper installer (0.9.13)"],
       ],
     },
     bread: {
@@ -221,7 +221,7 @@ export const copy: Record<Lang, Copy> = {
       facts: [
         ["106 / 106", "modelos reales de prueba salen cerrados de una reparación"],
         ["0,58 s", "para abrir 20 millones de triángulos (0.9.11)"],
-        ["20,8 MB", "todo el instalador de Caliper (0.9.11)"],
+        ["21,1 MB", "todo el instalador de Caliper (0.9.13)"],
       ],
     },
     bread: {
