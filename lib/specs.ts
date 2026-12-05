@@ -119,7 +119,7 @@ export const specs: Partial<Record<ToolId, Record<Lang, Spec>>> = {
   harbor: {
     en: {
       numbers: [
-        { value: "21.0 MB", label: "the APK for phones, with its torrent engine, FFmpeg audio and Chromecast" },
+        { value: "21.1 MB", label: "the APK for phones, with its torrent engine, FFmpeg audio and Chromecast" },
         { value: "Android 10", label: "or later" },
         { value: "0", label: "API keys inside the APK: metadata works without signing up" },
         { value: "0", label: "stream addons inside: it plays what your own addons return" },
@@ -137,11 +137,11 @@ export const specs: Partial<Record<ToolId, Record<Lang, Spec>>> = {
         "Torrents through librqbit, a Rust torrent engine, behind its HTTP API.",
         "Updates itself from GitHub, checked against the SHA-256 GitHub publishes.",
       ],
-      note: "Measured on a Samsung Galaxy A54 (Android 16, 120 Hz) with release builds 0.1.0 and 0.2.0; later versions were not measured again. Sizes from the 0.13.2 release.",
+      note: "Measured on a Samsung Galaxy A54 (Android 16, 120 Hz) with release builds 0.1.0 and 0.2.0; later versions were not measured again. Sizes from the 0.14.0 release.",
     },
     es: {
       numbers: [
-        { value: "21,0 MB", label: "el APK para celulares, con su motor de torrents, el audio de FFmpeg y Chromecast" },
+        { value: "21,1 MB", label: "el APK para celulares, con su motor de torrents, el audio de FFmpeg y Chromecast" },
         { value: "Android 10", label: "o más nuevo" },
         { value: "0", label: "claves de API dentro del APK: los metadatos andan sin registrarse" },
         { value: "0", label: "addons de streams adentro: reproduce lo que devuelven tus addons" },
@@ -159,7 +159,7 @@ export const specs: Partial<Record<ToolId, Record<Lang, Spec>>> = {
         "Torrents con librqbit, un motor de torrents en Rust, detrás de su API HTTP.",
         "Se actualiza sola desde GitHub, comparada con el SHA-256 que publica GitHub.",
       ],
-      note: "Medido en un Samsung Galaxy A54 (Android 16, 120 Hz) con builds de release 0.1.0 y 0.2.0; las versiones siguientes no se volvieron a medir. Tamaños de la release 0.13.2.",
+      note: "Medido en un Samsung Galaxy A54 (Android 16, 120 Hz) con builds de release 0.1.0 y 0.2.0; las versiones siguientes no se volvieron a medir. Tamaños de la release 0.14.0.",
     },
   },
 
