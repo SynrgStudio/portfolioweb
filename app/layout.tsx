@@ -2,6 +2,7 @@ import type { Metadata } from "next"
 import localFont from "next/font/local"
 import "./globals.css"
 import { LanguageProvider } from "@/components/language"
+import { LD } from "@/lib/seo"
 
 // Las dos tipografías van recortadas a lo que el sitio usa: Archivo en pesos
 // 400 a 700 y anchos 100 a 125, JetBrains Mono en 400 a 500, solo latín.
@@ -26,11 +27,19 @@ export const metadata: Metadata = {
   title: "SynrgStudio — software that doesn't make you wait",
   description:
     "SynrgStudio makes native tools for Windows, websites, automations, Blender add-ons and 3D models for print: Breadslicer, Seek, Jolt, Caliper and WebToMD.",
+  metadataBase: new URL("https://synrgs.tech"),
+  alternates: { canonical: "./" },
+  openGraph: { siteName: "SynrgStudio", type: "website", url: "./" },
 }
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   return (
     <html lang="en" className={`${sans.variable} ${mono.variable}`}>
+      <head>
+        {LD.map((d, i) => (
+          <script key={i} type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(d).replace(/</g, "\\u003c") }} />
+        ))}
+      </head>
       <body className="font-sans">
         <LanguageProvider>{children}</LanguageProvider>
       </body>
