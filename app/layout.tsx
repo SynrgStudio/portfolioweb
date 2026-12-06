@@ -26,7 +26,7 @@ const mono = localFont({
 export const metadata: Metadata = {
   title: "SynrgStudio — software that doesn't make you wait",
   description:
-    "SynrgStudio makes native tools for Windows, websites, automations, Blender add-ons and 3D models for print: Breadslicer, Seek, Jolt, Caliper and WebToMD.",
+    "SynrgStudio makes native tools for Windows, websites, automations, Blender add-ons and 3D models for print: Breadslicer, Caliper, nudl, Seek, Jolt, Pierr and WebToMD.",
   metadataBase: new URL("https://synrgs.tech"),
   alternates: { canonical: "./" },
   openGraph: { siteName: "SynrgStudio", type: "website", url: "./" },

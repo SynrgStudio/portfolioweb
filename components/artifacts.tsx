@@ -160,6 +160,31 @@ export function HarborPhones() {
 }
 
 // -------------------------------------------------------------------- Caliper
+// ---------------------------------------------------------------------- nudl
+// Three real screens of the phone layout, in the frame of a phone (credits: corpus/nudl/rules.md, rule 7).
+export function NudlPhones() {
+  const { t } = useLang()
+  const screens = [
+    { src: "/tools/nudl/phone-lite.webp", alt: "nudl: a Benchy and the settings panel" },
+    { src: "/tools/nudl/phone-paths.webp", alt: "nudl: the Benchy's toolpaths" },
+    { src: "/tools/nudl/phone-filled.webp", alt: "nudl: a full bed of Benchys" },
+  ]
+  return (
+    <Frame note={t.nudlNote}>
+      <div className="grid grid-cols-3 gap-3 bg-[radial-gradient(60%_60%_at_50%_45%,color-mix(in_srgb,var(--tone)_14%,transparent),transparent_70%)] p-4 sm:gap-5 sm:p-7">
+        {screens.map((s, i) => (
+          <div
+            key={s.src}
+            className={`rounded-[18px] bg-[linear-gradient(160deg,#1d2129,#0b0d11)] p-[5px] shadow-[0_0_0_1px_#2a2f38,0_30px_60px_-30px_rgba(0,0,0,0.9)] sm:rounded-[22px] ${i === 1 ? "-translate-y-3" : "translate-y-2"}`}
+          >
+            <Image src={s.src} alt={s.alt} width={412} height={892} sizes="(max-width: 1024px) 30vw, 220px" className="h-auto w-full rounded-[14px] sm:rounded-[17px]" />
+          </div>
+        ))}
+      </div>
+    </Frame>
+  )
+}
+
 export function CaliperSteps() {
   const { t } = useLang()
   return (

@@ -3,7 +3,7 @@
 // si allá cambian, se cambian acá.
 
 export type Lang = "en" | "es"
-export type ToolId = "breadslicer" | "seek" | "jolt" | "caliper" | "harbor" | "webtomd"
+export type ToolId = "breadslicer" | "seek" | "jolt" | "caliper" | "harbor" | "nudl" | "webtomd"
 export type SiteId = "puertorolero" | "breadslicer"
 export type AddonId = "damtools" | "bambu" | "cleaner" | "bridge"
 
@@ -32,6 +32,7 @@ export type Copy = {
   seekNote: string
   joltNote: string
   harborNote: string
+  nudlNote: string
   caliperSteps: [string, string][]
   webtomd: { raw: string; clean: string; tokens: string; note: string }
   web: {
@@ -107,7 +108,7 @@ export const copy: Record<Lang, Copy> = {
     },
     software: {
       label: "Software",
-      title: "Six tools, each for one job.",
+      title: "Seven tools, each for one job.",
       body: "Every figure below was taken from a real run and is published on the tool's own page.",
     },
     tools: {
@@ -147,6 +148,13 @@ export const copy: Record<Lang, Copy> = {
         figureLabel: "the whole APK, with its torrent engine, FFmpeg audio and Chromecast",
         meta: "Android 10 or later · Kotlin, Compose, Rust · English, Spanish, Portuguese · GPL v3",
       },
+      nudl: {
+        kind: "Filament slicer for Windows and Android",
+        body: "A slicer for the Bambu Lab A1 and A1 mini that runs on a Windows PC and on an Android phone, and sends the job to the printer through the PC, from anywhere. An independent port of Bambu Studio: not made or endorsed by Bambu Lab.",
+        figure: "21.4 MB",
+        figureLabel: "the whole slicer on Android, with every Bambu system profile inside",
+        meta: "Windows and Android · Rust, Slint · AGPL-3.0",
+      },
       webtomd: {
         kind: "Markdown proxy for LLMs",
         body: "Put md.synrgs.tech/v1/ in front of any URL and get the page back as clean Markdown, without the navigation, scripts and styles a model would pay to read. The instance is private, with a key per person; the code is open, to run your own.",
@@ -165,6 +173,7 @@ export const copy: Record<Lang, Copy> = {
     seekNote: "A real answer, typo included.",
     joltNote: "Split view: two panes, each with its own tabs.",
     harborNote: "Home and Continue from 0.14.2, a series from 0.9.0. Posters from TMDB · Tears of Steel (CC BY 3.0) Blender Foundation | mango.blender.org",
+    nudlNote: "nudl 0.2.1 in its phone layout: a Benchy, its toolpaths, and a full bed. 3DBenchy (3dbenchy.com) by Creative Tools, now NTI Group, CC0 1.0",
     caliperSteps: [
       ["Open", "Browse your STL files. The camera stays where you left it."],
       ["Inspect", "Mesh analysis runs when you ask, not on every file you open."],
@@ -231,7 +240,7 @@ export const copy: Record<Lang, Copy> = {
       rows: [
         {
           name: "Native",
-          body: "No browser engine inside. Breadslicer is one 67 MB executable that talks to the GPU directly, and Jolt is a single file.",
+          body: "No browser engine inside. Breadslicer is one 95 MB executable that talks to the GPU directly, and Jolt is a single file.",
         },
         {
           name: "Measured",
@@ -264,8 +273,8 @@ export const copy: Record<Lang, Copy> = {
       rows: [
         {
           name: "Software",
-          body: "Native tools for Windows, written in Rust and C++: a resin slicer, a file explorer, a file search for AI agents and an STL repair tool.",
-          proof: "5 tools published",
+          body: "Native tools for Windows, written in Rust and C++: a resin slicer, a filament slicer, a file explorer, a file search for AI agents and an STL repair tool.",
+          proof: "7 tools published",
         },
         {
           name: "Web",
@@ -287,7 +296,7 @@ export const copy: Record<Lang, Copy> = {
     index: {
       label: "Work",
       title: "Everything published so far.",
-      body: "Eleven pieces of work. Each one opens with its screenshots and its numbers.",
+      body: "Fourteen pieces of work. Each one opens with its screenshots and its numbers.",
       all: "All the work",
     },
     why: {
@@ -296,7 +305,7 @@ export const copy: Record<Lang, Copy> = {
       rows: [
         {
           name: "It gets finished",
-          body: "Nothing here is a concept. Six tools, four add-ons and two sites are published and in use today.",
+          body: "Nothing here is a concept. Seven tools, four add-ons and two sites are published and in use today.",
         },
         {
           name: "Numbers, not adjectives",
@@ -358,7 +367,7 @@ export const copy: Record<Lang, Copy> = {
     },
     software: {
       label: "Software",
-      title: "Seis herramientas, cada una para un trabajo.",
+      title: "Siete herramientas, cada una para un trabajo.",
       body: "Cada cifra de abajo salió de una corrida real y está publicada en la página de su herramienta.",
     },
     tools: {
@@ -398,6 +407,13 @@ export const copy: Record<Lang, Copy> = {
         figureLabel: "todo el APK, con su motor de torrents, el audio de FFmpeg y Chromecast",
         meta: "Android 10 o más nuevo · Kotlin, Compose, Rust · inglés, español, portugués · GPL v3",
       },
+      nudl: {
+        kind: "Slicer de filamento para Windows y Android",
+        body: "Un slicer para las Bambu Lab A1 y A1 mini que corre en una PC con Windows y en un celular Android, y le manda el trabajo a la impresora a través de la PC, desde cualquier lado. Un port independiente de Bambu Studio: no lo hizo ni lo respalda Bambu Lab.",
+        figure: "21,4 MB",
+        figureLabel: "el slicer entero en Android, con todos los perfiles de sistema de Bambu adentro",
+        meta: "Windows y Android · Rust, Slint · AGPL-3.0",
+      },
       webtomd: {
         kind: "Proxy de Markdown para LLM",
         body: "Poné md.synrgs.tech/v1/ delante de cualquier URL y recibís la página en Markdown limpio, sin la navegación, los scripts ni los estilos que un modelo pagaría por leer. La instancia es privada, con una clave por persona; el código es abierto, para montar la tuya.",
@@ -416,6 +432,7 @@ export const copy: Record<Lang, Copy> = {
     seekNote: "Una respuesta real, con el error de tipeo incluido.",
     joltNote: "Vista dividida: dos paneles, cada uno con sus pestañas.",
     harborNote: "Inicio y Continuar de la 0.14.2, una serie de la 0.9.0. Pósters de TMDB · Tears of Steel (CC BY 3.0) Blender Foundation | mango.blender.org",
+    nudlNote: "nudl 0.2.1 con la interfaz del celular: un Benchy, sus trayectorias y una cama llena. 3DBenchy (3dbenchy.com) de Creative Tools, ahora NTI Group, CC0 1.0",
     caliperSteps: [
       ["Abrir", "Recorré tus archivos STL. La cámara queda donde la dejaste."],
       ["Inspeccionar", "El análisis de malla corre cuando lo pedís, no en cada archivo que abrís."],
@@ -482,7 +499,7 @@ export const copy: Record<Lang, Copy> = {
       rows: [
         {
           name: "Nativo",
-          body: "Sin motor de navegador adentro. Breadslicer es un ejecutable de 67 MB que le habla directo a la GPU, y Jolt es un solo archivo.",
+          body: "Sin motor de navegador adentro. Breadslicer es un ejecutable de 95 MB que le habla directo a la GPU, y Jolt es un solo archivo.",
         },
         {
           name: "Medido",
@@ -515,8 +532,8 @@ export const copy: Record<Lang, Copy> = {
       rows: [
         {
           name: "Software",
-          body: "Herramientas nativas para Windows, escritas en Rust y C++: un slicer de resina, un explorador de archivos, un buscador de archivos para agentes de IA y un reparador de STL.",
-          proof: "5 herramientas publicadas",
+          body: "Herramientas nativas para Windows, escritas en Rust y C++: un slicer de resina, un slicer de filamento, un explorador de archivos, un buscador de archivos para agentes de IA y un reparador de STL.",
+          proof: "7 herramientas publicadas",
         },
         {
           name: "Web",
@@ -538,7 +555,7 @@ export const copy: Record<Lang, Copy> = {
     index: {
       label: "Trabajo",
       title: "Todo lo publicado hasta hoy.",
-      body: "Once trabajos. Cada uno se abre con sus capturas y sus números.",
+      body: "Catorce trabajos. Cada uno se abre con sus capturas y sus números.",
       all: "Todo el trabajo",
     },
     why: {
@@ -547,7 +564,7 @@ export const copy: Record<Lang, Copy> = {
       rows: [
         {
           name: "Se termina",
-          body: "Acá nada es un concepto. Seis herramientas, cuatro addons y dos sitios están publicados y en uso hoy.",
+          body: "Acá nada es un concepto. Siete herramientas, cuatro addons y dos sitios están publicados y en uso hoy.",
         },
         {
           name: "Números, no adjetivos",
@@ -639,6 +656,14 @@ export const tools: {
     tone: "#7dd3fc",
     site: { label: "pierr.synrgs.tech", href: "https://pierr.synrgs.tech" },
     repo: "https://github.com/SynrgStudio/pierr-android",
+  },
+  {
+    id: "nudl",
+    name: "nudl",
+    icon: "/tools/nudl.svg",
+    tone: "#e2a750",
+    site: { label: "nudl.synrgs.tech", href: "https://nudl.synrgs.tech" },
+    repo: "https://github.com/breadslicer-app/nudl",
   },
   {
     id: "webtomd",
