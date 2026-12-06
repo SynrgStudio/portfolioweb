@@ -18,7 +18,7 @@ export default function EcosystemPage() {
       <main className="relative">
         <Ecosystem />
       </main>
-      <div className="relative z-10 bg-[#111214]">
+      <div className="relative z-10 bg-[#0c0c0d]">
         <Contact />
       </div>
     </>

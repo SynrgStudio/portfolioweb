@@ -79,7 +79,7 @@ export function BreadslicerSteps() {
                 onMouseEnter={() => setActive(i)}
                 aria-current={i === active}
                 className="flex w-full flex-col gap-1 px-2 py-3 text-left transition-colors sm:px-3"
-                style={{ color: i === active ? "#f0f0ed" : "#83878b" }}
+                style={{ color: i === active ? "#f3f3f1" : "#808082" }}
               >
                 <span className="truncate">{t.breadslicerSteps[step.key][0]}</span>
                 <span style={{ color: i === active ? "var(--tone)" : undefined }}>{step.time} s</span>
@@ -199,7 +199,7 @@ export function TokenBars() {
     <Frame note={t.webtomd.note}>
       <div className="space-y-6 p-4 font-mono text-xs sm:p-5">
         {[
-          { label: t.webtomd.raw, value: RAW, color: "#3d4044" },
+          { label: t.webtomd.raw, value: RAW, color: "#38383b" },
           { label: t.webtomd.clean, value: CLEAN, color: "var(--tone)" },
         ].map((row) => (
           <div key={row.label}>

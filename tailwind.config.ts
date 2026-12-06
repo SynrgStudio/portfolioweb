@@ -7,15 +7,15 @@ const config: Config = {
   theme: {
     extend: {
       colors: {
-        bg: "#111214",
-        panel: "#181a1d",
-        "panel-2": "#1e2023",
-        line: "#2b2d30",
-        "line-strong": "#3d4044",
-        ink: "#f0f0ed",
-        body: "#c9cacb",
-        muted: "#a3a4a6",
-        faint: "#83878b",
+        bg: "#0c0c0d",
+        panel: "#141415",
+        "panel-2": "#1a1a1c",
+        line: "#262628",
+        "line-strong": "#38383b",
+        ink: "#f3f3f1",
+        body: "#cbcbcb",
+        muted: "#a1a1a1",
+        faint: "#808082",
       },
       fontFamily: {
         sans: ["var(--font-sans)", "Fallback Arial", "Fallback Roboto", "Fallback DejaVu", "ui-sans-serif", "system-ui", "sans-serif"],

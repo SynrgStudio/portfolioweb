@@ -159,7 +159,7 @@ export default function Solid() {
 
         const diameter = `Ø ${Math.round(r * 2)} px`
         const dw = ctx.measureText(diameter).width
-        ctx.fillStyle = "#111214"
+        ctx.fillStyle = "#0c0c0d"
         ctx.fillRect(cx - dw / 2 - 6, dy - 8, dw + 12, 16)
         ctx.fillStyle = `rgba(${INK}, 0.75)`
         ctx.textAlign = "center"
@@ -232,7 +232,7 @@ export default function Solid() {
         const along = k === 0 ? 0.5 : 0.3
         const lx = ax + (mouse.x - ax) * along + nx * 14 * side
         const ly = ay + (mouse.y - ay) * along + ny * 14 * side
-        ctx.fillStyle = "#111214"
+        ctx.fillStyle = "#0c0c0d"
         ctx.fillRect(lx - tw / 2 - 4, ly - 8, tw + 8, 16)
         ctx.fillStyle = `rgba(${INK}, ${Math.min(1, strength + 0.1)})`
         ctx.fillText(label, lx, ly)

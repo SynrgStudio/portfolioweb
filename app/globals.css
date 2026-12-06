@@ -4,7 +4,7 @@
 
 :root {
   color-scheme: dark;
-  --tone: #f0f0ed; /* acento vigente; cada herramienta lo redefine */
+  --tone: #f3f3f1; /* acento vigente; cada herramienta lo redefine */
 }
 
 /* Tipografías de respaldo, mientras llega Archivo. Cada una va agrandada para
@@ -55,14 +55,14 @@ html {
 
 body {
   position: relative; /* la hoja de puntos ocupa todo su alto */
-  background: #111214;
-  color: #c9cacb;
+  background: #0c0c0d;
+  color: #cbcbcb;
   -webkit-font-smoothing: antialiased;
 }
 
 ::selection {
-  background: #f0f0ed;
-  color: #111214;
+  background: #f3f3f1;
+  color: #0c0c0d;
 }
 
 :focus-visible {
@@ -79,7 +79,7 @@ body {
     font-weight: 700;
     letter-spacing: -0.035em;
     line-height: 0.98;
-    color: #f0f0ed;
+    color: #f3f3f1;
     text-wrap: balance;
   }
 
@@ -89,7 +89,7 @@ body {
     font-size: 0.75rem;
     letter-spacing: 0.08em;
     text-transform: uppercase;
-    color: #83878b;
+    color: #808082;
   }
 
   .wrap {
@@ -104,8 +104,8 @@ body {
     display: inline-flex;
     align-items: baseline;
     gap: 0.4em;
-    color: #f0f0ed;
-    border-bottom: 1px solid #3d4044;
+    color: #f3f3f1;
+    border-bottom: 1px solid #38383b;
     padding-bottom: 2px;
     transition: border-color 0.15s, color 0.15s;
   }
@@ -188,8 +188,8 @@ body {
 /* Regla: una marca cada 10 px y una más alta cada 100 */
 .ruler {
   background-image:
-    linear-gradient(to right, #73777b 1px, transparent 1px),
-    linear-gradient(to right, #3d4044 1px, transparent 1px);
+    linear-gradient(to right, #6f6f72 1px, transparent 1px),
+    linear-gradient(to right, #38383b 1px, transparent 1px);
   background-size: 100px 12px, 10px 5px;
   background-position: left bottom;
   background-repeat: repeat-x;
@@ -198,7 +198,7 @@ body {
 /* Cota vertical de una sección: línea, topes y la altura medida */
 .dim {
   width: 9px;
-  border-block: 1px solid #3d4044;
+  border-block: 1px solid #38383b;
 }
 .dim::before {
   content: "";
@@ -206,7 +206,7 @@ body {
   inset-block: 0;
   left: 4px;
   width: 1px;
-  background: #2b2d30;
+  background: #262628;
 }
 .dim-label {
   position: sticky;
@@ -215,7 +215,7 @@ body {
   width: 15px;
   margin: 2.5rem 0 2.5rem -3px;
   padding-block: 6px;
-  background: #111214;
+  background: #0c0c0d;
   writing-mode: vertical-rl;
   transform: rotate(180deg);
   font-family: var(--font-mono), ui-monospace, monospace;
@@ -223,7 +223,7 @@ body {
   line-height: 15px;
   letter-spacing: 0.06em;
   white-space: nowrap;
-  color: #83878b;
+  color: #808082;
 }
 
 /* ------------------------------------------------- Glitch al cambiar idioma */
@@ -257,7 +257,7 @@ body {
   height: var(--gh, 0);
   z-index: 100;
   pointer-events: none;
-  background: #f0f0ed;
+  background: #f3f3f1;
   mix-blend-mode: difference;
   opacity: var(--go, 0);
 }

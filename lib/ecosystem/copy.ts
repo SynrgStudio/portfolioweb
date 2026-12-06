@@ -151,7 +151,7 @@ export const copy: Record<Lang, Copy> = {
       layerSub: (z, seg, ms) => `z = ${z} mm · ${seg} edges cut in ${ms}, here`,
       idle: "The layer appears here when the cut starts.",
       note: "Layers are cut live from the real mesh, 0.05 mm each, 50 µm per pixel. The supports are a sketch computed here from the faces that look down; Breadslicer's generator does much more.",
-      real: (c) => `This is the project as Breadslicer saved it: the turn, the lift and every support come from its .bread file. Supports are kept as data, never as a mesh: ${c.bases} bases, ${c.trunks} trunks, ${c.branches} branches, ${c.leaves} leaves, ${c.braces} braces and ${c.tips} tips, rebuilt here piece by piece. Every layer is cut live, 0.05 mm each, 50 µm per pixel.`,
+      real: (c) => `This is the project as Breadslicer saved it: the turn, the lift and every support come from its .bread file. Supports are kept as data, never as a mesh: ${c.bases} bases, ${c.trunks} trunks, ${c.branches} branches, ${c.leaves} leaves, ${c.braces} braces and ${c.tips} tips, rebuilt here piece by piece, and its layers cut live, 0.05 mm each, 50 µm per pixel.`,
       rebuilt: (ms, tri) => `supports rebuilt from SUPP in ${ms}, ${tri} triangles`,
       facts: [
         ["0.66 s", "to slice 991 layers of a 1.9 M-triangle miniature, with supports"],

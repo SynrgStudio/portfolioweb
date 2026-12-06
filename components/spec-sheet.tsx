@@ -59,7 +59,7 @@ export default function SpecSheet({
                     className="h-full"
                     style={{
                       width: `${Math.max((row.amount / max) * 100, 0.4)}%`,
-                      background: row.own ? "var(--tone)" : "#73777b",
+                      background: row.own ? "var(--tone)" : "#6f6f72",
                     }}
                   />
                 </div>

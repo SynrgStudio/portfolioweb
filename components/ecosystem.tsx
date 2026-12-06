@@ -10,7 +10,7 @@ import type { Engine, Stats } from "@/lib/ecosystem/engine"
 // y, delante, un capítulo por herramienta. Cada capítulo es alto y su texto queda fijo mientras
 // el scroll avanza la escena: S = capítulo + cuánto se avanzó en él.
 
-const TONE = { caliper: "#f68a3b", bread: "#f2e3c2", slicer: "#d7a75a", ink: "#f0f0ed" }
+const TONE = { caliper: "#f68a3b", bread: "#f2e3c2", slicer: "#d7a75a", ink: "#f3f3f1" }
 const CHAPTERS = [150, 320, 320, 360, 220, 160] // alto de cada capítulo, en vh
 // el degradado lateral se desvanece arriba y abajo: cuando el capítulo se suelta y sube, no deja un borde
 const FADE_Y = "linear-gradient(180deg, transparent 0, #000 22%, #000 78%, transparent 100%)"
@@ -109,7 +109,7 @@ export default function Ecosystem() {
       <div aria-hidden="true" className="pointer-events-none fixed inset-0 z-0 transition-opacity duration-500" style={{ opacity: S > 4.98 ? 0 : 1 }}>
         <div className="absolute inset-0" style={{ background: "radial-gradient(60% 70% at 66% 45%, rgba(215,167,90,.10), transparent 70%), radial-gradient(40% 50% at 20% 90%, rgba(246,138,59,.06), transparent 70%)" }} />
         <canvas ref={canvas} className="absolute inset-0 h-full w-full transition-opacity duration-700" style={{ opacity: ready ? 1 : 0 }} />
-        <div className="absolute inset-x-0 bottom-0 h-40" style={{ background: "linear-gradient(transparent, #111214)" }} />
+        <div className="absolute inset-x-0 bottom-0 h-40" style={{ background: "linear-gradient(transparent, #0c0c0d)" }} />
         <SceneLabel refEl={lStl} tone="#c9ced2">{t.bread.labels.stl(mb(stats.stlBytes ?? (stats.triangles ? 84 + stats.triangles * 50 : undefined)))}</SceneLabel>
         <SceneLabel refEl={lBread} tone={TONE.bread}>{t.bread.labels.bread(mb(stats.writeBytes ?? stats.breadBytes), ratioText)}</SceneLabel>
         <SceneLabel refEl={lVerify} tone="#7bd88f">{stats.mismatches === 0 ? t.bread.labels.verify(n(stats.corners)) : t.bread.labels.verifying}</SceneLabel>
@@ -151,9 +151,9 @@ export default function Ecosystem() {
           <div className="grid gap-2.5 font-mono text-[13px]">
             <Row label={t.caliper.rows.open} value={repaired ? 0 : d?.open} dot="#ff4d4d" n={n} />
             <Row label={t.caliper.rows.flipped} value={repaired ? 0 : d?.inconsistent} dot="#a96bff" n={n} />
-            <Row label={t.caliper.rows.nonManifold} value={repaired ? 0 : d?.nonManifold} dot="#83878b" n={n} />
+            <Row label={t.caliper.rows.nonManifold} value={repaired ? 0 : d?.nonManifold} dot="#808082" n={n} />
           </div>
-          <p className="mt-4 border-t border-line pt-3 text-[13px] leading-relaxed" style={{ color: repaired ? TONE.caliper : "#a3a4a6" }}>
+          <p className="mt-4 border-t border-line pt-3 text-[13px] leading-relaxed" style={{ color: repaired ? TONE.caliper : "#a1a1a1" }}>
             {repaired ? `✓ ${t.caliper.closed}` : `${n(stats.damaged?.edges)} · ${ms(stats.damaged?.ms)}`}
           </p>
         </Panel>
@@ -355,7 +355,7 @@ function Steps({ steps, active, tone }: { steps: string[]; active: number; tone:
   return (
     <ol className="flex gap-2 font-mono text-[11px] uppercase tracking-[.12em]">
       {steps.map((s, i) => (
-        <li key={s} className="flex-1 border-t-2 pt-2 transition-colors duration-500" style={{ borderColor: i <= active ? tone : "#2b2d30", color: i === active ? tone : i < active ? "#a3a4a6" : "#83878b" }}>
+        <li key={s} className="flex-1 border-t-2 pt-2 transition-colors duration-500" style={{ borderColor: i <= active ? tone : "#262628", color: i === active ? tone : i < active ? "#a1a1a1" : "#808082" }}>
           {String(i + 1).padStart(2, "0")} {s}
         </li>
       ))}
@@ -381,7 +381,7 @@ function Live({ label, value, sub, on, now, tone }: { label: string; value: stri
   return (
     <div className="-mx-2 flex items-baseline justify-between gap-4 px-2 py-0.5 transition-all duration-500" style={{ opacity: on ? 1 : 0.3, background: now ? "rgba(242,227,194,.07)" : "transparent", boxShadow: now ? "inset 2px 0 0 #f2e3c2" : "none" }}>
       <span className={now ? "text-ink" : "text-muted"}>{label}</span>
-      <span className="text-right tabular-nums" style={{ color: tone ?? "#f0f0ed" }}>
+      <span className="text-right tabular-nums" style={{ color: tone ?? "#f3f3f1" }}>
         {value}
         {sub && <span className="ml-2 text-faint">{sub}</span>}
       </span>
@@ -394,7 +394,7 @@ function Bars({ stl, bread, on, squeeze }: { stl?: number; bread?: number; on: b
   const w = stl && bread ? Math.max(0.6, (bread / stl) * 100) : 0
   return (
     <div className="mt-4 grid gap-1.5" aria-hidden="true">
-      <div className="h-2 bg-[#3d4044] transition-transform duration-1000" style={{ transform: `scaleX(${on ? 1 : 0})`, transformOrigin: "left" }} />
+      <div className="h-2 bg-[#38383b] transition-transform duration-1000" style={{ transform: `scaleX(${on ? 1 : 0})`, transformOrigin: "left" }} />
       <div className="h-2 transition-all duration-1000" style={{ width: squeeze ? `${w}%` : on ? "100%" : 0, background: "#f2e3c2", boxShadow: "0 0 12px rgba(242,227,194,.7)" }} />
     </div>
   )
@@ -418,7 +418,7 @@ function SceneLabel({ refEl, tone, left, children }: { refEl: React.RefObject<HT
   return (
     <div ref={refEl} className="absolute left-0 top-0 hidden lg:block" style={{ opacity: 0, willChange: "transform" }}>
       <div className={left ? "-translate-x-full -translate-y-1/2 pr-3" : "-translate-y-full pb-2 pl-3"}>
-        <span className={left ? "whitespace-nowrap border-r-2 bg-[#111214]/80 px-2.5 py-1 font-mono text-[12px]" : "whitespace-nowrap border-l-2 bg-[#111214]/80 px-2.5 py-1 font-mono text-[12px]"} style={{ borderColor: tone, color: tone }}>
+        <span className={left ? "whitespace-nowrap border-r-2 bg-[#0c0c0d]/80 px-2.5 py-1 font-mono text-[12px]" : "whitespace-nowrap border-l-2 bg-[#0c0c0d]/80 px-2.5 py-1 font-mono text-[12px]"} style={{ borderColor: tone, color: tone }}>
           {children}
         </span>
       </div>
@@ -429,7 +429,7 @@ function SceneLabel({ refEl, tone, left, children }: { refEl: React.RefObject<HT
 function Hud({ on, children }: { on: boolean; children: React.ReactNode }) {
   return (
     <p className="flex max-w-[34rem] items-start gap-2.5 font-mono text-xs leading-relaxed text-muted">
-      <span className="mt-1 inline-block h-2 w-2 flex-none rounded-full" style={{ background: on ? "#7bd88f" : "#83878b", boxShadow: on ? "0 0 10px #7bd88f" : "none" }} />
+      <span className="mt-1 inline-block h-2 w-2 flex-none rounded-full" style={{ background: on ? "#7bd88f" : "#808082", boxShadow: on ? "0 0 10px #7bd88f" : "none" }} />
       <span>{children}</span>
     </p>
   )
@@ -442,12 +442,12 @@ function Chain({ t, on }: { t: LoopCopy; on: boolean }) {
   const [still, setStill] = useState(false)
   useEffect(() => setStill(matchMedia("(prefers-reduced-motion: reduce)").matches), [])
   const nodes = [
-    { id: "blender", x: 90, y: 80, label: t.nodes.blender, tone: "#a3a4a6" },
+    { id: "blender", x: 90, y: 80, label: t.nodes.blender, tone: "#a1a1a1" },
     { id: "caliper", x: 90, y: 270, label: t.nodes.caliper, tone: TONE.caliper, img: "/tools/caliper.svg" },
     { id: "bread", x: 480, y: 270, label: t.nodes.bread, tone: TONE.bread, big: true },
     { id: "slicer", x: 870, y: 270, label: t.nodes.slicer, tone: TONE.slicer, img: "/tools/breadslicer.png" },
-    { id: "printer", x: 870, y: 460, label: t.nodes.printer, tone: "#a3a4a6" },
-    { id: "browser", x: 480, y: 460, label: t.nodes.browser, tone: "#a3a4a6" },
+    { id: "printer", x: 870, y: 460, label: t.nodes.printer, tone: "#a1a1a1" },
+    { id: "browser", x: 480, y: 460, label: t.nodes.browser, tone: "#a1a1a1" },
   ]
   const at = (id: string) => nodes.find((x) => x.id === id)!
   // lo que viaja por cada línea: en su sentido (go) y al revés (back)
@@ -494,7 +494,7 @@ function Chain({ t, on }: { t: LoopCopy; on: boolean }) {
           return (
             <g key={id}>
               <path id={id} d={`M${x1} ${y1} L${x2} ${y2}`} fill="none" />
-              <line x1={x1} y1={y1} x2={x2} y2={y2} stroke="#2b2d30" strokeWidth={2} />
+              <line x1={x1} y1={y1} x2={x2} y2={y2} stroke="#262628" strokeWidth={2} />
               <line
                 x1={x1}
                 y1={y1}
@@ -512,7 +512,7 @@ function Chain({ t, on }: { t: LoopCopy; on: boolean }) {
                 x={vertical ? mx + (e.side ?? 1) * 32 : mx}
                 y={vertical ? my + 4 : my - 18}
                 textAnchor={vertical ? ((e.side ?? 1) > 0 ? "start" : "end") : "middle"}
-                fill="#a3a4a6"
+                fill="#a1a1a1"
                 style={{ font: "500 12.5px var(--font-mono), monospace", opacity: on ? 1 : 0, transition: `opacity .6s ${0.4 + i * 0.18}s` }}
               >
                 {e.label}
@@ -529,7 +529,7 @@ function Chain({ t, on }: { t: LoopCopy; on: boolean }) {
                         <mpath href={`#${id}`} />
                       </animateMotion>
                       <circle r={8} fill={e.tone} opacity={0.35} filter="url(#glow)" />
-                      <rect x={-w / 2} y={-9} width={w} height={18} rx={3} fill="#111214" stroke={e.tone} strokeWidth={1} />
+                      <rect x={-w / 2} y={-9} width={w} height={18} rx={3} fill="#0c0c0d" stroke={e.tone} strokeWidth={1} />
                       <text y={4} textAnchor="middle" fill={e.tone} style={{ font: "600 10.5px var(--font-mono), monospace" }}>
                         {tag}
                       </text>
@@ -555,7 +555,7 @@ function Chain({ t, on }: { t: LoopCopy; on: boolean }) {
                 {!still && (
                   <animateMotion dur="48s" begin={`-${(i / ring.length) * 48}s`} repeatCount="indefinite" path="M550 270 A70 70 0 1 1 410 270 A70 70 0 1 1 550 270" />
                 )}
-                <rect x={-17} y={-8} width={34} height={16} rx={2} fill="#111214" stroke={TONE.bread} strokeOpacity={0.45} />
+                <rect x={-17} y={-8} width={34} height={16} rx={2} fill="#0c0c0d" stroke={TONE.bread} strokeOpacity={0.45} />
                 <text y={3.5} textAnchor="middle" fill={TONE.bread} style={{ font: "600 9px var(--font-mono), monospace" }}>
                   {tag}
                 </text>
@@ -566,7 +566,7 @@ function Chain({ t, on }: { t: LoopCopy; on: boolean }) {
 
         {nodes.map((nd) => (
           <g key={nd.id} transform={`translate(${nd.x} ${nd.y})`}>
-            <circle r={nd.big ? 46 : R(nd)} fill="#111214" stroke={nd.tone} strokeWidth={nd.big ? 2 : 1.5} />
+            <circle r={nd.big ? 46 : R(nd)} fill="#0c0c0d" stroke={nd.tone} strokeWidth={nd.big ? 2 : 1.5} />
             {!nd.big && <circle r={R(nd)} fill={nd.tone} opacity={0.06} />}
             {nd.big ? (
               <text y={6} textAnchor="middle" fill={nd.tone} style={{ font: "700 17px var(--font-sans), sans-serif", fontStretch: "125%" }}>
@@ -578,7 +578,7 @@ function Chain({ t, on }: { t: LoopCopy; on: boolean }) {
               <NodeIcon id={nd.id} tone={nd.tone} />
             )}
             {!nd.big && (
-              <text y={R(nd) + 22} textAnchor="middle" fill="#f0f0ed" style={{ font: "700 14px var(--font-sans), sans-serif", fontStretch: "125%" }}>
+              <text y={R(nd) + 22} textAnchor="middle" fill="#f3f3f1" style={{ font: "700 14px var(--font-sans), sans-serif", fontStretch: "125%" }}>
                 {nd.label}
               </text>
             )}
