@@ -134,7 +134,7 @@ export const copy: Record<Lang, Copy> = {
       },
       caliper: {
         kind: "Mesh viewer and repair",
-        body: "Opens, inspects and repairs STL, OBJ, 3MF and .bread files. Analysis runs when you ask for it, and a repair is saved as a separate copy, so the original is never changed.",
+        body: "A free alternative to Meshmixer and Netfabb for repairing STL files. Opens, inspects and repairs STL, OBJ, 3MF and .bread files; a repair is saved as a separate copy, so the original is never changed.",
         figure: "106 / 106",
         figureLabel: "real test models come out of a repair closed",
         meta: "Windows, free · Linux in Nightly, paid",
@@ -385,7 +385,7 @@ export const copy: Record<Lang, Copy> = {
       },
       caliper: {
         kind: "Visor y reparador de mallas",
-        body: "Abre, inspecciona y repara archivos STL, OBJ, 3MF y .bread. El análisis corre cuando lo pedís, y una reparación se guarda como copia aparte, así que el original nunca cambia.",
+        body: "Una alternativa gratis a Meshmixer y Netfabb para reparar archivos STL. Abre, inspecciona y repara STL, OBJ, 3MF y .bread; una reparación se guarda como copia aparte, así que el original nunca cambia.",
         figure: "106 / 106",
         figureLabel: "modelos reales de prueba salen cerrados de una reparación",
         meta: "Windows, gratis · Linux en Nightly, pago",

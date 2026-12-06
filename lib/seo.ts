@@ -10,7 +10,7 @@ const card = (id: string) => (copy.en.tools as unknown as Record<string, { kind:
 
 // Caliper no tiene sitio en estos repos: lo que diga de él sale de su tarjeta y su ficha.
 const EXTRA: Record<string, string> = {
-  caliper: "A free alternative to Autodesk Meshmixer and Netfabb for checking and repairing STL files on Windows: holes, non-manifold edges, flipped normals and cavities, repaired as a separate copy.",
+  caliper: "By SynrgStudio, at caliper.synrgs.tech (not to be confused with other companies named Caliper). It checks and repairs STL files on Windows: holes, non-manifold edges, flipped normals and cavities, repaired as a separate copy.",
 }
 
 export const LD = [
