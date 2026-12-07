@@ -27,7 +27,7 @@ export const specs: Partial<Record<ToolId, Record<Lang, Spec>>> = {
       numbers: [
         { value: "35 / 35", label: "real broken meshes repaired" },
         { value: "0.000 mm", label: "between the hollowing preview and the result" },
-        { value: "11×", label: "smaller than the STL, with nothing lost" },
+        { value: "12.6×", label: "smaller than the STL, with nothing lost" },
         { value: "171", label: "printers in the catalogue" },
       ],
       compare: {
@@ -49,7 +49,7 @@ export const specs: Partial<Record<ToolId, Record<Lang, Spec>>> = {
       numbers: [
         { value: "35 / 35", label: "mallas rotas reales reparadas" },
         { value: "0,000 mm", label: "entre la vista previa del ahuecado y el resultado" },
-        { value: "11×", label: "más chico que el STL, sin perder nada" },
+        { value: "12,6×", label: "más chico que el STL, sin perder nada" },
         { value: "171", label: "impresoras en el catálogo" },
       ],
       compare: {
