@@ -273,7 +273,7 @@ export const copy: Record<Lang, Copy> = {
       rows: [
         {
           name: "Software",
-          body: "Native tools for Windows, written in Rust and C++: a resin slicer, a filament slicer, a file explorer, a file search for AI agents and an STL repair tool.",
+          body: "Native tools for Windows and Android, written in Rust, C++ and Kotlin: a resin slicer, a filament slicer, an STL repair tool, a file explorer, a file search for AI agents, a movie and TV app, and a Markdown proxy for LLMs.",
           proof: "7 tools published",
         },
         {
@@ -532,7 +532,7 @@ export const copy: Record<Lang, Copy> = {
       rows: [
         {
           name: "Software",
-          body: "Herramientas nativas para Windows, escritas en Rust y C++: un slicer de resina, un slicer de filamento, un explorador de archivos, un buscador de archivos para agentes de IA y un reparador de STL.",
+          body: "Herramientas nativas para Windows y Android, escritas en Rust, C++ y Kotlin: un slicer de resina, un slicer de filamento, un reparador de STL, un explorador de archivos, un buscador de archivos para agentes de IA, una app de películas y series, y un proxy de Markdown para LLM.",
           proof: "7 herramientas publicadas",
         },
         {
