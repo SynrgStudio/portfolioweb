@@ -110,7 +110,7 @@ export const copy: Record<Lang, Copy> = {
       facts: [
         ["106 / 106", "real test models come out of a repair closed"],
         ["0.58 s", "to open 20 million triangles (0.9.11)"],
-        ["21.1 MB", "the whole Caliper installer (0.9.14)"],
+        ["21.2 MB", "the whole Caliper installer for Windows (0.9.15)"],
       ],
     },
     bread: {
@@ -190,7 +190,7 @@ export const copy: Record<Lang, Copy> = {
     },
     get: {
       title: "Get them.",
-      caliper: { kind: "Repair · free", body: "Analysis and repair of meshes for 3D printing, for Windows.", cta: "caliper.synrgs.tech" },
+      caliper: { kind: "Repair · free", body: "Analysis and repair of meshes for 3D printing, for Windows and Linux.", cta: "caliper.synrgs.tech" },
       bread: { kind: "Format · Apache-2.0", body: `The specification, version 3, the conformance files and the reference implementation: bread-format ${FACTS.crateVersion} on crates.io, ${FACTS.npmVersion} on npm and ${FACTS.pypiVersion} on PyPI.`, cta: "bread.synrgs.tech" },
       slicer: { kind: "Slicer · beta", body: "The resin slicer, free software, in open beta for Windows.", cta: "breadslicer.app" },
     },
@@ -221,7 +221,7 @@ export const copy: Record<Lang, Copy> = {
       facts: [
         ["106 / 106", "modelos reales de prueba salen cerrados de una reparación"],
         ["0,58 s", "para abrir 20 millones de triángulos (0.9.11)"],
-        ["21,1 MB", "todo el instalador de Caliper (0.9.14)"],
+        ["21,2 MB", "todo el instalador de Caliper para Windows (0.9.15)"],
       ],
     },
     bread: {
@@ -301,7 +301,7 @@ export const copy: Record<Lang, Copy> = {
     },
     get: {
       title: "Conseguilas.",
-      caliper: { kind: "Reparación · gratis", body: "Análisis y reparación de mallas para impresión 3D, para Windows.", cta: "caliper.synrgs.tech" },
+      caliper: { kind: "Reparación · gratis", body: "Análisis y reparación de mallas para impresión 3D, para Windows y Linux.", cta: "caliper.synrgs.tech" },
       bread: { kind: "Formato · Apache-2.0", body: `La especificación, versión 3, los archivos de conformidad y la implementación de referencia: bread-format ${FACTS.crateVersion} en crates.io, ${FACTS.npmVersion} en npm y ${FACTS.pypiVersion} en PyPI.`, cta: "bread.synrgs.tech" },
       slicer: { kind: "Slicer · beta", body: "El slicer de resina, software libre, en beta abierta para Windows.", cta: "breadslicer.app" },
     },

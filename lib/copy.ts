@@ -138,7 +138,7 @@ export const copy: Record<Lang, Copy> = {
         body: "A free alternative to Meshmixer and Netfabb for repairing STL files. Opens, inspects and repairs STL, OBJ, 3MF and .bread files; a repair is saved as a separate copy, so the original is never changed.",
         figure: "106 / 106",
         figureLabel: "real test models come out of a repair closed",
-        meta: "Windows, free · Linux in Nightly, paid",
+        meta: "Windows and Linux, free · Nightly, paid, gets features first",
         store: { note: "Or from the Microsoft Store: signed by Microsoft and kept up to date for you.", alt: "Download from the Microsoft Store" },
       },
       harbor: {
@@ -397,7 +397,7 @@ export const copy: Record<Lang, Copy> = {
         body: "Una alternativa gratis a Meshmixer y Netfabb para reparar archivos STL. Abre, inspecciona y repara STL, OBJ, 3MF y .bread; una reparación se guarda como copia aparte, así que el original nunca cambia.",
         figure: "106 / 106",
         figureLabel: "modelos reales de prueba salen cerrados de una reparación",
-        meta: "Windows, gratis · Linux en Nightly, pago",
+        meta: "Windows y Linux, gratis · Nightly, pago, recibe funciones antes",
         store: { note: "O desde Microsoft Store: firmado por Microsoft y siempre actualizado.", alt: "Descargar desde Microsoft Store" },
       },
       harbor: {

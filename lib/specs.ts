@@ -75,7 +75,7 @@ export const specs: Partial<Record<ToolId, Record<Lang, Spec>>> = {
         { value: "0.58 s", label: "to open 20 million triangles" },
         { value: "0 mm", label: "median distance from a repaired vertex to the original" },
         { value: "106 / 106", label: "are left unchanged by a second repair" },
-        { value: "21.1 MB", label: "the installer, everything included (0.9.14)" },
+        { value: "21.2 MB", label: "the Windows installer, everything included (0.9.15)" },
       ],
       compare: {
         title: "Time to open a model, ready to draw",
@@ -97,7 +97,7 @@ export const specs: Partial<Record<ToolId, Record<Lang, Spec>>> = {
         { value: "0,58 s", label: "para abrir 20 millones de triángulos" },
         { value: "0 mm", label: "distancia mediana de un vértice reparado al original" },
         { value: "106 / 106", label: "no cambian con una segunda reparación" },
-        { value: "21,1 MB", label: "el instalador, con todo incluido (0.9.14)" },
+        { value: "21,2 MB", label: "el instalador de Windows, con todo incluido (0.9.15)" },
       ],
       compare: {
         title: "Tiempo para abrir un modelo, listo para dibujar",
