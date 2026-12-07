@@ -6,7 +6,7 @@
     "dev": "next dev",
     "build": "next build",
     "typecheck": "tsc --noEmit",
-    "deploy": "next build && npx wrangler deploy"
+    "deploy": "next build && npx wrangler deploy && node scripts/purge-cache.mjs"
   },
   "dependencies": {
     "next": "15.5.29",
