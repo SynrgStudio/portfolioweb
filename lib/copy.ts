@@ -240,7 +240,7 @@ export const copy: Record<Lang, Copy> = {
       rows: [
         {
           name: "Native",
-          body: "No browser engine inside. Breadslicer is one 104 MB executable that talks to the GPU directly, and Jolt is a single file.",
+          body: "No browser engine inside. Breadslicer is one 101 MB executable that talks to the GPU directly, and Jolt is a single file.",
         },
         {
           name: "Measured",
@@ -499,7 +499,7 @@ export const copy: Record<Lang, Copy> = {
       rows: [
         {
           name: "Nativo",
-          body: "Sin motor de navegador adentro. Breadslicer es un ejecutable de 104 MB que le habla directo a la GPU, y Jolt es un solo archivo.",
+          body: "Sin motor de navegador adentro. Breadslicer es un ejecutable de 101 MB que le habla directo a la GPU, y Jolt es un solo archivo.",
         },
         {
           name: "Medido",
