@@ -150,9 +150,9 @@ export const copy: Record<Lang, Copy> = {
       },
       nudl: {
         kind: "Filament slicer for Windows and Android",
-        body: "A slicer for the Bambu Lab A1 and A1 mini that runs on a Windows PC and on an Android phone, and sends the job to the printer through the PC, from anywhere. An independent port of Bambu Studio: not made or endorsed by Bambu Lab.",
-        figure: "21.4 MB",
-        figureLabel: "the whole slicer on Android, with every Bambu system profile inside",
+        body: "A slicer for Bambu Lab printers that runs on a Windows PC and on an Android phone, and sends the job to the printer through the PC, from anywhere. It offers the A1, A1 mini, P1P, P1S, X1, X1 Carbon and X1E (prints checked on an A1; sending to the others not tried on a real printer), with several plates, pauses by layer and .bread files. An independent port of Bambu Studio: not made or endorsed by Bambu Lab.",
+        figure: "25.4 MB",
+        figureLabel: "the whole slicer on Android, with every system profile inside (0.3.0)",
         meta: "Windows and Android · Rust, Slint · AGPL-3.0",
       },
       webtomd: {
@@ -409,9 +409,9 @@ export const copy: Record<Lang, Copy> = {
       },
       nudl: {
         kind: "Slicer de filamento para Windows y Android",
-        body: "Un slicer para las Bambu Lab A1 y A1 mini que corre en una PC con Windows y en un celular Android, y le manda el trabajo a la impresora a través de la PC, desde cualquier lado. Un port independiente de Bambu Studio: no lo hizo ni lo respalda Bambu Lab.",
-        figure: "21,4 MB",
-        figureLabel: "el slicer entero en Android, con todos los perfiles de sistema de Bambu adentro",
+        body: "Un slicer para impresoras Bambu Lab que corre en una PC con Windows y en un celular Android, y le manda el trabajo a la impresora a través de la PC, desde cualquier lado. Ofrece las A1, A1 mini, P1P, P1S, X1, X1 Carbon y X1E (las impresiones se comprobaron en una A1; mandar a las otras no se probó en una impresora real), con varias placas, pausas por capa y archivos .bread. Un port independiente de Bambu Studio: no lo hizo ni lo respalda Bambu Lab.",
+        figure: "25,4 MB",
+        figureLabel: "el slicer entero en Android, con todos los perfiles de sistema adentro (0.3.0)",
         meta: "Windows y Android · Rust, Slint · AGPL-3.0",
       },
       webtomd: {

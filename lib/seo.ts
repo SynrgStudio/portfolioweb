@@ -53,7 +53,7 @@ export function llms() {
     "## Also",
     "",
     "- [.bread](https://bread.synrgs.tech): an open, lossless 3D file format that replaces STL, with a reference implementation in Rust, JavaScript and Python.",
-    "- [nudl](https://nudl.synrgs.tech): a slicer for the Bambu Lab A1 and A1 mini that runs on Windows and Android.",
+    "- [nudl](https://nudl.synrgs.tech): a slicer for Bambu Lab printers (A1, A1 mini, P1P, P1S, X1, X1 Carbon, X1E; prints checked on an A1) that runs on Windows and Android, and reads and saves .bread.",
     `- [How Caliper, .bread and Breadslicer connect](${URL_}/ecosystem/)`,
     `- [All the work](${URL_}/work/)`,
     "",
