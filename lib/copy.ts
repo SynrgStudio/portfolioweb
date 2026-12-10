@@ -118,6 +118,7 @@ export const copy: Record<Lang, Copy> = {
         figure: "0.66 s",
         figureLabel: "to slice 991 layers of a 92 MB miniature",
         meta: "Windows · Rust, Slint, wgpu · early access",
+        store: { note: "Or from the Microsoft Store: signed by Microsoft and kept up to date for you.", alt: "Download from the Microsoft Store" },
       },
       seek: {
         kind: "File search for AI agents",
@@ -377,6 +378,7 @@ export const copy: Record<Lang, Copy> = {
         figure: "0.66 s",
         figureLabel: "para cortar 991 capas de una miniatura de 92 MB",
         meta: "Windows · Rust, Slint, wgpu · acceso anticipado",
+        store: { note: "O desde Microsoft Store: firmado por Microsoft y siempre actualizado.", alt: "Descargar desde Microsoft Store" },
       },
       seek: {
         kind: "Búsqueda de archivos para agentes de IA",
@@ -624,6 +626,7 @@ export const tools: {
     icon: "/tools/breadslicer.png",
     tone: "#d7a75a",
     site: { label: "breadslicer.app", href: "https://breadslicer.app" },
+    store: "https://apps.microsoft.com/detail/9MVJFP8TTLJS?mode=full",
   },
   {
     id: "seek",
